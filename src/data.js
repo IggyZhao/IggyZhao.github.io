@@ -358,6 +358,7 @@ window.CV = {
       { name: "Information Systems Research", count: 3 },
       { name: "Journal of the Association for Information Systems", count: 1 },
       { name: "Production and Operations Management", count: 1 },
+      { name: "Decision Sciences", count: 1 },
       { name: "Information Systems Journal", count: 1 },
       { name: "ACM Transactions on Management Information Systems", count: 2 },
       { name: "Internet Research", count: 15 },
@@ -366,7 +367,7 @@ window.CV = {
       { name: "Information Technology for Development", count: 49 },
       { name: "Industrial Management & Data Systems", count: 4 },
     ],
-    journalTotal: 87,
+    journalTotal: 90,
     // Ordered by prestige; per-venue counts retained but no longer displayed.
     conferenceReviewer: [
       { name: "International Conference on Information Systems (ICIS)", count: 24 },
@@ -385,7 +386,7 @@ window.CV = {
       { name: "AIS Special Interest Group on Decision Support and Analytics Symposium (SIGDSA)", count: 1 },
       { name: "DIGI+ Postdoctoral Fellowship", count: 3 },
     ],
-    conferenceTotal: 81,
+    conferenceTotal: 85,
     communityIS: [
       "Mentor, AOM CTO Division Career Mentorship Program",
       "Mentor, AIS SIG DITE Career Mentorship Program",
