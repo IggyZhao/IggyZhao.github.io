@@ -1,6 +1,6 @@
 // All factual content, no invented taglines.
 window.CV = {
-  updated: "November 2026", // auto-stamped by deploy.sh on every deploy
+  updated: "December 2026", // auto-stamped by deploy.sh on every deploy
   name: "Ziyi Zhao",
   nickname: "Iggy",
   title: "Assistant Professor of Information Systems & Business Analytics",
@@ -53,6 +53,14 @@ window.CV = {
       figureUrl: "figures/kill-two-birds/",
     },
     {
+      id: "ambient",
+      authors: "Hertelendy, A., Cho, K., Zhao, Z., & Li, J.",
+      title: "The Verification Tax and the Routinization Dividend: How Ambient AI Scribes Reshape Physician Work",
+      status: "Under Review",
+      venue: "Information Systems Research",
+      presented: ["WISE 2026", "DSI 2026", "INFORMS 2026", "CIST 2026 — Best Paper Runner-up", "FIU Population Health Initiative 2026"],
+    },
+    {
       id: "infocomp",
       figure: "dia",
       figureUrl: "figures/digital-information-asymmetries/",
@@ -61,14 +69,6 @@ window.CV = {
       status: "Under Review",
       venue: "Journal of the Association for Information Systems",
       presented: ["AOM 2025"],
-    },
-    {
-      id: "ambient",
-      authors: "Hertelendy, A., Cho, K., Zhao, Z., & Li, J.",
-      title: "The Verification Tax and the Routinization Dividend: How Ambient AI Scribes Reshape Physician Work",
-      status: "Preparation to Submission",
-      venue: "Information Systems Research",
-      presented: ["WISE 2026", "DSI 2026", "INFORMS 2026", "CIST 2026 — Best Paper Runner-up", "FIU Population Health Initiative 2026"],
     },
     {
       id: "primingai",
