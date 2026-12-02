@@ -341,6 +341,7 @@ window.CV = {
 
   service: {
     committee: [
+      "Associate Editor, International Conference on Information Systems (ICIS 2027)",
       "Associate Editor, European Conference on Information Systems (ECIS 2027)",
       "Associate Editor, From Generative AI to Agentic IS, WI 2026",
       "Session Chair, AI/ML In Decision Making, DSI Annual Conference 2026",
