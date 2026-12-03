@@ -38,7 +38,7 @@ window.CV = {
       figureUrl: "figures/search-as-me/",
       authors: "Zhao, Z., Shan, G., Jung, J., & Wattal, S.",
       title: "Search As Me, With Me, For Me: How AI Search Modalities and Behavioral Visibility Shape Knowledge Work?",
-      status: "Under Revision, Second Round",
+      status: "Under Revision · 2nd Round",
       venue: "MIS Quarterly",
       presented: ["AMCIS 2025 — Best ERF Paper"],
     },
