@@ -22,6 +22,7 @@ window.CV = {
   },
 
   workingPapers: [
+    // <<< cvsync:workingPapers:start >>>
     {
       id: "decoding",
       authors: "Zhao, Z., Cho, K., Aaltonen, A., & Straub, D.",
@@ -34,13 +35,13 @@ window.CV = {
     },
     {
       id: "searchas",
-      figure: "searchas",
-      figureUrl: "figures/search-as-me/",
       authors: "Zhao, Z., Shan, G., Jung, J., & Wattal, S.",
       title: "Search As Me, With Me, For Me: How AI Search Modalities and Behavioral Visibility Shape Knowledge Work?",
       status: "Under Revision · 2nd Round",
       venue: "MIS Quarterly",
       presented: ["AMCIS 2025 — Best ERF Paper"],
+      figure: "searchas",
+      figureUrl: "figures/search-as-me/",
     },
     {
       id: "ambient",
@@ -52,13 +53,13 @@ window.CV = {
     },
     {
       id: "infocomp",
-      figure: "dia",
-      figureUrl: "figures/digital-information-asymmetries/",
       authors: "Scheepers, R., Zhao, Z., & Straub, D.",
       title: "Theorizing Digital Information Asymmetries: How Firms Build Information-Based Competitive Advantage",
       status: "Under Review",
       venue: "Journal of the Association for Information Systems",
       presented: ["AOM 2025"],
+      figure: "dia",
+      figureUrl: "figures/digital-information-asymmetries/",
     },
     {
       id: "killtwo",
@@ -77,44 +78,45 @@ window.CV = {
       status: "Preparation to Submission",
       venue: "Journal of Management Information Systems",
       presented: ["AOM 2025", "Advanced Practices Council, SIM 2025"],
-      link: { label: "AI Opportunity Index", url: "https://aioindex.org" },
+      link: {"label": "AI Opportunity Index", "url": "https://aioindex.org"},
     },
     {
       id: "vibecoding",
       authors: "Boussioux, L., Zhao, Z., Cho, K.",
-      title: "One Tool, One Taste? How Vibe Coding Trades Collective Diversity for Individual Creativity",
-      status: "Preparation to Submission",
+      title: "One Tool, One Taste? Design Homogenization in Vibe-coded Websites and What Builders Perceive",
+      status: "Under Review",
       venue: "PNAS Nexus",
       presented: ["Wharton AI and the Future of Work 2026", "AOM 2026", "OUI 2026", "INFORMS 2026", "DSI 2026"],
-      link: { label: "SSRN preprint", url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7323058" },
+      link: {"label": "SSRN preprint", "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7323058"},
     },
+    // <<< cvsync:workingPapers:end >>>
   ],
 
   inProgress: [
+    // <<< cvsync:inProgress:start >>>
     {
       id: "invisible",
       authors: "Zhao, Z., Cho, K., Aaltonen, A., & Straub, D.",
-      title: "Making the Invisible Visible: Computational Process Tracing of Human-GenAI Collaboration",
+      title: "Making the Invisible Visible: Multimodal Observation of Sequential Activity with Intelligent Coding (MOSAIC)",
       status: "Experiment in Progress",
       venue: "MIS Quarterly",
       presented: ["INFORMS 2025", "INFORMS Data Science 2025", "NYU AI Workshop 2025", "Wharton AI and the Future of Work 2025", "GenAI Research Methods 2026", "DSI 2026"],
-      link: { label: "Interactive demo", url: "https://making-the-screen-computable.vercel.app" },
-    },
-    {
-      id: "generativity",
-      authors: "Boussioux, L., Zhao, Z., Cho, K.",
-      title: "The Anatomy of a Skill: Triple-Interface Design and the Structural Determinants of Agentic-Artifact Adoption",
-      status: "Drafting",
-      venue: "Management Science",
-      presented: ["Wharton AI and the Future of Work 2026", "SCECR 2026", "INFORMS 2026", "CIST 2026", "ICIS 2026"],
+      link: {"label": "Interactive demo", "url": "https://making-the-screen-computable.vercel.app"},
     },
     {
       id: "timing",
       authors: "Yang, R., Zhao, Z., Cho, K., & Ayabakan, S.",
       title: "Timing Matters: AI Response Time in Healthcare Decision-Making",
-      status: "Experiment in Progress",
-      venue: "Information Systems Research",
+      status: "Preparation to Submission",
+      venue: "Journal of the American Medical Informatics Association",
       presented: ["ICIS 2025", "CHITA 2026", "INFORMS 2026"],
+    },
+    {
+      id: "priced",
+      authors: "Boussioux, L., Zhao, Z., & Cho, K.",
+      title: "Where Should the Person Look? Delegated Work as a Workflow, Priced but Not Governed",
+      status: "Drafting",
+      venue: "Management Science",
     },
     {
       id: "skillartifacts",
@@ -123,6 +125,7 @@ window.CV = {
       status: "Conceptualizing",
       venue: "MIS Quarterly",
     },
+    // <<< cvsync:inProgress:end >>>
   ],
 
   published: [
