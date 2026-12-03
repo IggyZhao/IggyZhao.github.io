@@ -140,6 +140,7 @@ window.CV = {
 
   // Presentations with geography for the map. Each has its own title.
   presentations: [
+    // <<< cvsync:presentations:start >>>
     { date: "2026-12-16", displayDate: "2026-12", venue: "Workshop on Information Systems and Economics (WISE 2026)", title: "The Verification Tax and the Routinization Dividend: How Ambient AI Scribes Reshape Physician Work", authors: "Hertelendy, Cho, Zhao, Li*", city: "Lisbon, Portugal", lat: 38.72, lng: -9.14 },
     { date: "2026-12", venue: "International Conference on Information Systems (ICIS 2026)", title: "The Anatomy of a Skill: Triple-Interface Design and the Structural Determinants of Agentic-Artifact Adoption", authors: "Boussioux, Zhao, Cho*", city: "Lisbon, Portugal", lat: 38.72, lng: -9.14 },
     { date: "2026-11-21", displayDate: "2026-11", venue: "Decision Sciences Institute Annual Meeting (DSI 2026)", title: "The Verification Tax and the Routinization Dividend: How Ambient AI Scribes Reshape Physician Work", authors: "Hertelendy, Cho, Zhao*, Li", city: "San Francisco, CA", lat: 37.77, lng: -122.42 },
@@ -188,6 +189,7 @@ window.CV = {
     { date: "2023-05", venue: "LUISS — AI and emerging technologies: Beyond the hype", title: "Humans vs AI: The Impact of Source Credibility and Recommendation Quality on the Adoption of Programming Solutions", authors: "Zhao, Cho, Aaltonen*", city: "Rome, Italy", lat: 41.9, lng: 12.5 },
     { date: "2022-08", venue: "Americas Conference on Information Systems (AMCIS 2022)", title: "SME Digitization: How Do Micro, Small, And Medium-Sized Firms Digitize?", authors: "Zhao*, Havakhor, Mandviwalla", city: "Minneapolis, MN", lat: 44.98, lng: -93.27 },
     { date: "2022-06", venue: "Statistical Challenges in Electronic Commerce Research (SCECR 2022)", title: "Can Digital Permeation Explain Forward-Looking Value In Public Firms?", authors: "Zhao*, Havakhor, Schuff, Thatcher, Mandviwalla, Bhise", city: "Madrid, Spain", lat: 40.42, lng: -3.7 },
+    // <<< cvsync:presentations:end >>>
   ],
 
   invitedTalks: [
@@ -293,9 +295,12 @@ window.CV = {
       // <<< cvsync:researchGrants:end >>>
     ],
     fiu: [
+      // <<< cvsync:fiu:start >>>
       "Dean's Office Travel Funding (2026) — $4,000",
+      // <<< cvsync:fiu:end >>>
     ],
     temple: [
+      // <<< cvsync:temple:start >>>
       "2nd RAIS Symposium Award (2026) — $2,500",
       "IBIT Funding (2026) — $1,000",
       "1st RAIS Symposium Award (2025) — $4,000",
@@ -307,35 +312,45 @@ window.CV = {
       "26th Young Scholars Interdisciplinary Funding (2023) — $2,500",
       "25th Young Scholars Interdisciplinary Funding (2022) — $1,800",
       "24th Young Scholars Interdisciplinary Funding (2022) — $1,250",
+      // <<< cvsync:temple:end >>>
     ],
     uconn: [
+      // <<< cvsync:uconn:start >>>
       "Nominee for the Graduate Hall of Fame (2021)",
       "2021 Spring Scholarship (Top 1 academic performance) — $2,925",
       "2020 Spring Scholarship (Top 1 academic performance) — $2,925",
       "2020 Grace Hopper Celebration of Women in Computing Scholarship — $449",
+      // <<< cvsync:uconn:end >>>
     ],
     nottingham: [
+      // <<< cvsync:nottingham:start >>>
       "Inspirational Women Awards (Only Student Awardee) (2019)",
       "Outstanding Graduate Awards (2019)",
       "Provost's Scholarship (2019) — $2,150",
       "Provincial Scholarship (2018) — $850",
       "Outstanding Student Awards (2017, 2018)",
       "Dean's Scholarship (2017, 2018) — $850",
+      // <<< cvsync:nottingham:end >>>
     ],
     certificates: [
+      // <<< cvsync:certificates:start >>>
       "AIS SIGDITE PhD Research Seminar on Digital Innovation (2025)",
       "Online Teaching Certificate, Fox School of Business (2025)",
       "Certified Reviewer for Information Technology for Development (2024)",
       "Certified Peer Reviewer for Elsevier (2024)",
       "PhD Teaching Academy, Fox School of Business (2023)",
       "Certified Tableau Desktop Specialist (2020)",
+      // <<< cvsync:certificates:end >>>
     ],
     other: [
+      // <<< cvsync:other:start >>>
       "1st Place, Institute of Chartered Accountants in England and Wales Business Competition (2019)",
       "Achievement Award, Research for Digital Transformation, Peking University (2018)",
       "Outstanding Volunteer, 3rd Global SME Summit, Global Alliance of SMEs (2017)",
+      // <<< cvsync:other:end >>>
     ],
     media: [
+      // <<< cvsync:media:start >>>
       "AIS Member Spotlight",
       "AIS InSider — Jan 1, 2026",
       "AIS InSider — Oct 16, 2025",
@@ -343,6 +358,7 @@ window.CV = {
       "AIS InSider — Nov 6, 2024",
       "The Fox Brief — July 25, 2025",
       "Substack (Levendis, 2026)",
+      // <<< cvsync:media:end >>>
     ],
   },
 
