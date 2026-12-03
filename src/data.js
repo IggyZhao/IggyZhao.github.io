@@ -43,16 +43,6 @@ window.CV = {
       presented: ["AMCIS 2025 — Best ERF Paper"],
     },
     {
-      id: "killtwo",
-      authors: "Zhao, Z., Aaltonen, A., & Pang, M.S.",
-      title: "Kill Two Birds with One Stone: Using Cross-Platform Software Development Kits for Digital Innovations",
-      status: "Under Review",
-      venue: "Management Science",
-      presented: ["AOM 2025", "BU PlatStrat 2024", "EU-DPRN 2024", "ICIS 2023", "AMCIS 2023 — Top 25% ERF Paper"],
-      figure: "killtwo",
-      figureUrl: "figures/kill-two-birds/",
-    },
-    {
       id: "ambient",
       authors: "Hertelendy, A., Cho, K., Zhao, Z., & Li, J.",
       title: "The Verification Tax and the Routinization Dividend: How Ambient AI Scribes Reshape Physician Work",
@@ -69,6 +59,16 @@ window.CV = {
       status: "Under Review",
       venue: "Journal of the Association for Information Systems",
       presented: ["AOM 2025"],
+    },
+    {
+      id: "killtwo",
+      authors: "Zhao, Z., Aaltonen, A., & Pang, M.S.",
+      title: "Kill Two Birds with One Stone: Using Cross-Platform Software Development Kits for Digital Innovations",
+      status: "Preparation to Submission",
+      venue: "MIS Quarterly",
+      presented: ["AOM 2025", "BU PlatStrat 2024", "EU-DPRN 2024", "ICIS 2023", "AMCIS 2023 — Top 25% ERF Paper"],
+      figure: "killtwo",
+      figureUrl: "figures/kill-two-birds/",
     },
     {
       id: "primingai",
