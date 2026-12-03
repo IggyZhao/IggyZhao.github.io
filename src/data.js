@@ -82,7 +82,7 @@ window.CV = {
     },
     {
       id: "vibecoding",
-      authors: "Boussioux, L., Zhao, Z., Cho, K.",
+      authors: "Boussioux, L., Zhao, Z., & Cho, K.",
       title: "One Tool, One Taste? Design Homogenization in Vibe-coded Websites and What Builders Perceive",
       status: "Under Review",
       venue: "PNAS Nexus",
