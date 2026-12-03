@@ -265,6 +265,7 @@ window.CV = {
 
   honors: {
     researchHonors: [
+      // <<< cvsync:researchHonors:start >>>
       "Best Paper Runner-up, CIST 2026",
       "Outstanding Reviewer Award, AOM CTO Division (2026)",
       "Outstanding Editor, Information Technology for Development, Awarded by AIS (2026)",
@@ -278,8 +279,10 @@ window.CV = {
       "Doctoral Consortium Fellow, BU Platform Strategy Research Symposium (2024)",
       "Doctoral Consortium Fellow, European Digital Platform Research Network (2024)",
       "Top 25% ERF Paper, AMCIS (2023)",
+      // <<< cvsync:researchHonors:end >>>
     ],
     researchGrants: [
+      // <<< cvsync:researchGrants:start >>>
       "Google Vertex AI Agent Builder (2026) — $1,000",
       "Google Cloud Research Credits (2026) — $5,000",
       "Google Career Launchpad Program (2026) — $5,000",
@@ -287,6 +290,7 @@ window.CV = {
       "Advanced Practices Council of Society for Information Management (2025) — $5,000",
       "Syntheticusers.com Research Grant (2024) — $6,000",
       "NSF Travel Funding, Grant #2328 (2024) — $1,024",
+      // <<< cvsync:researchGrants:end >>>
     ],
     fiu: [
       "Dean's Office Travel Funding (2026) — $4,000",
@@ -344,6 +348,7 @@ window.CV = {
 
   service: {
     committee: [
+      // <<< cvsync:committee:start >>>
       "Associate Editor, International Conference on Information Systems (ICIS 2027)",
       "Associate Editor, European Conference on Information Systems (ECIS 2027)",
       "Associate Editor, From Generative AI to Agentic IS, WI 2026",
@@ -355,9 +360,11 @@ window.CV = {
       "Committee Member, INFORMS Workshop on Data Science 2025",
       "Committee Member, International Conference on Computational Social Science 2024",
       "Committee Member, KrAIS Summer Workshop 2023",
+      // <<< cvsync:committee:end >>>
     ],
     // Ordered by prestige; per-venue counts retained but no longer displayed.
     journalReviewer: [
+      // <<< cvsync:journalReviewer:start >>>
       { name: "MIS Quarterly", count: 1 },
       { name: "Information Systems Research", count: 3 },
       { name: "Journal of the Association for Information Systems", count: 1 },
@@ -370,10 +377,12 @@ window.CV = {
       { name: "Journal of Business Research", count: 1 },
       { name: "Information Technology for Development", count: 49 },
       { name: "Industrial Management & Data Systems", count: 4 },
+      // <<< cvsync:journalReviewer:end >>>
     ],
     journalTotal: 90,
     // Ordered by prestige; per-venue counts retained but no longer displayed.
     conferenceReviewer: [
+      // <<< cvsync:conferenceReviewer:start >>>
       { name: "International Conference on Information Systems (ICIS)", count: 24 },
       { name: "Academy of Management Annual Meeting (AOM)", count: 13 },
       { name: "European Conference on Information Systems (ECIS)", count: 2 },
@@ -389,19 +398,24 @@ window.CV = {
       { name: "Korea Artificial Intelligence Society Workshop (KrAIS)", count: 2 },
       { name: "AIS Special Interest Group on Decision Support and Analytics Symposium (SIGDSA)", count: 1 },
       { name: "DIGI+ Postdoctoral Fellowship", count: 3 },
+      // <<< cvsync:conferenceReviewer:end >>>
     ],
     conferenceTotal: 85,
     communityIS: [
+      // <<< cvsync:communityIS:start >>>
       "Mentor, AOM CTO Division Career Mentorship Program",
       "Mentor, AIS SIG DITE Career Mentorship Program",
       "MIS Quarterly Insider Interviewer",
       "Volunteer, ICIS 2021, 2022, 2024",
       "Volunteer, AMCIS 2022",
+      // <<< cvsync:communityIS:end >>>
     ],
     communityFIU: [
+      // <<< cvsync:communityFIU:start >>>
       "Moderator, “AI, Digital Health & Emerging Technologies” roundtable, FIU Population Health Initiative Conference (2026)",
       "Moderator, “AI on the Frontline: Delivering ROI, Reliability and Resilience in Critical Industries” panel, AI 305 Conference",
       "Mentor, ATOM × AIS Technology Innovation 2026 Challenge (FIU)",
+      // <<< cvsync:communityFIU:end >>>
     ],
   },
 };
