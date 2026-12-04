@@ -105,14 +105,6 @@ function Teaching() {
           confidence, and the ability to ask meaningful questions, so students can become the
           <strong> Most Valuable Player</strong> (MVP) at work.
         </p>
-        <a className="teach-site" href="https://genai-business-studio.vercel.app" target="_blank" rel="noopener">
-          <img src="assets/mvp-studio-preview.jpg" alt="Course arc in three phases: The Builder, The Operator, The Executive" loading="lazy"/>
-          <span className="teach-site-cap">
-            <span className="teach-site-eyebrow">Course website · ISM 4421</span>
-            <span className="teach-site-title">The MVP Studio</span>
-            <span className="teach-site-go">Visit the site ↗</span>
-          </span>
-        </a>
       </div>
 
       <div className="course-list reveal">
@@ -134,6 +126,28 @@ function Teaching() {
             <div className="course-expand">+</div>
           </div>
         ))}
+      </div>
+
+      <div className="teach-sites reveal">
+        <div className="teach-sites-label">Course websites</div>
+        <div className="teach-sites-grid">
+          <a className="teach-site" href="https://genai-business-studio.vercel.app" target="_blank" rel="noopener">
+            <img src="assets/mvp-studio-preview.jpg" alt="Course arc in three phases: The Builder, The Operator, The Executive" loading="lazy"/>
+            <span className="teach-site-cap">
+              <span className="teach-site-eyebrow">ISM 4421 · Undergraduate, in person</span>
+              <span className="teach-site-title">The MVP Studio</span>
+              <span className="teach-site-go">Visit the site ↗</span>
+            </span>
+          </a>
+          <a className="teach-site" href="https://business-analytics-applications.vercel.app" target="_blank" rel="noopener">
+            <img src="assets/analytics-applications-preview.jpg" alt="The seven weeks of the course and the nine company data tables each week opens" loading="lazy"/>
+            <span className="teach-site-cap">
+              <span className="teach-site-eyebrow">ISM 6136 · Professional MBA, online</span>
+              <span className="teach-site-title">Business Analytics Applications</span>
+              <span className="teach-site-go">Visit the site ↗</span>
+            </span>
+          </a>
+        </div>
       </div>
 
     </section>
