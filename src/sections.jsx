@@ -132,7 +132,7 @@ function Teaching() {
         <div className="teach-sites-label">Course websites</div>
         <div className="teach-sites-grid">
           <a className="teach-site" href="https://genai-business-studio.vercel.app" target="_blank" rel="noopener">
-            <img src="assets/mvp-studio-preview.jpg" alt="Course arc in three phases: The Builder, The Operator, The Executive" loading="lazy"/>
+            <img src="assets/mvp-studio-preview.jpg" alt="Road map of the twenty MVPs, in three phases: The Builder, The Operator, The Executive" loading="lazy"/>
             <span className="teach-site-cap">
               <span className="teach-site-eyebrow">ISM 4421 · Undergraduate, in person</span>
               <span className="teach-site-title">The MVP Studio</span>
@@ -140,7 +140,7 @@ function Teaching() {
             </span>
           </a>
           <a className="teach-site" href="https://business-analytics-applications.vercel.app" target="_blank" rel="noopener">
-            <img src="assets/analytics-applications-preview.jpg" alt="The seven weeks of the course and the nine company data tables each week opens" loading="lazy"/>
+            <img src="assets/analytics-applications-preview.jpg" alt="What the course is built on, and the seven weeks with the nine company data tables each one opens" loading="lazy"/>
             <span className="teach-site-cap">
               <span className="teach-site-eyebrow">ISM 6136 · Professional MBA, online</span>
               <span className="teach-site-title">Business Analytics Applications</span>
