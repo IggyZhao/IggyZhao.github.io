@@ -208,10 +208,8 @@ function Honors() {
         </div>
       </div>
 
-      {/* Footer strip: certificates, societal, media */}
+      {/* Footer strip: media */}
       <div className="honors-misc reveal">
-        <HonorBlock label="Professional certificates" items={h.certificates}/>
-        <HonorBlock label="Societal &amp; academic" items={h.other}/>
         <HonorBlock label="Media coverage" items={h.media}/>
       </div>
     </section>

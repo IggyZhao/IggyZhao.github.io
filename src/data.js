@@ -329,27 +329,12 @@ window.CV = {
       "Inspirational Women Awards (Only Student Awardee) (2019)",
       "Outstanding Graduate Awards (2019)",
       "Provost's Scholarship (2019) — $2,150",
+      "1st Place, Institute of Chartered Accountants in England and Wales Business Competition (2019)",
       "Provincial Scholarship (2018) — $850",
+      "Achievement Award, Research for Digital Transformation, Peking University (2018)",
       "Outstanding Student Awards (2017, 2018)",
       "Dean's Scholarship (2017, 2018) — $850",
       // <<< cvsync:nottingham:end >>>
-    ],
-    certificates: [
-      // <<< cvsync:certificates:start >>>
-      "AIS SIGDITE PhD Research Seminar on Digital Innovation (2025)",
-      "Online Teaching Certificate, Fox School of Business (2025)",
-      "Certified Reviewer for Information Technology for Development (2024)",
-      "Certified Peer Reviewer for Elsevier (2024)",
-      "PhD Teaching Academy, Fox School of Business (2023)",
-      "Certified Tableau Desktop Specialist (2020)",
-      // <<< cvsync:certificates:end >>>
-    ],
-    other: [
-      // <<< cvsync:other:start >>>
-      "1st Place, Institute of Chartered Accountants in England and Wales Business Competition (2019)",
-      "Achievement Award, Research for Digital Transformation, Peking University (2018)",
-      "Outstanding Volunteer, 3rd Global SME Summit, Global Alliance of SMEs (2017)",
-      // <<< cvsync:other:end >>>
     ],
     media: [
       // <<< cvsync:media:start >>>

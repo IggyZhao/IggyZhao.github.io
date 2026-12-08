@@ -1257,7 +1257,7 @@ section.block { padding: 140px 32px; border-top: 1px solid var(--line); position
 .honor-list li:last-child { border-bottom: none; }
 
 .honors-misc {
-  display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px;
+  display: grid; grid-template-columns: repeat(2, 1fr); gap: 40px;
   padding-top: 40px; border-top: 1px dashed var(--line);
 }
 
