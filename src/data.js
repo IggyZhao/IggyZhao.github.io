@@ -49,7 +49,7 @@ window.CV = {
       title: "The Verification Tax and the Routinization Dividend: How Ambient AI Scribes Reshape Physician Work",
       status: "Under Review",
       venue: "Information Systems Research",
-      presented: ["WISE 2026", "DSI 2026", "INFORMS 2026", "CIST 2026 — Best Paper Runner-up", "FIU Population Health Initiative 2026"],
+      presented: ["WORTH 2027", "Stanford AI+HEALTH 2026", "WISE 2026", "DSI 2026", "INFORMS 2026", "CIST 2026 — Best Paper Runner-up", "FIU Population Health Initiative 2026"],
     },
     {
       id: "infocomp",
@@ -141,8 +141,10 @@ window.CV = {
   // Presentations with geography for the map. Each has its own title.
   presentations: [
     // <<< cvsync:presentations:start >>>
+    { date: "2027-02-19", displayDate: "2027-02", venue: "2nd Workshop on Responsible Tech (WORTH 2027)", title: "The Verification Tax and the Routinization Dividend: How Ambient AI Scribes Reshape Physician Work", authors: "Hertelendy, Cho, Zhao, Li*", city: "Tucson, AZ", lat: 32.22, lng: -110.97 },
     { date: "2026-12-16", displayDate: "2026-12", venue: "Workshop on Information Systems and Economics (WISE 2026)", title: "The Verification Tax and the Routinization Dividend: How Ambient AI Scribes Reshape Physician Work", authors: "Hertelendy, Cho, Zhao, Li*", city: "Lisbon, Portugal", lat: 38.72, lng: -9.14 },
     { date: "2026-12", venue: "International Conference on Information Systems (ICIS 2026)", title: "The Anatomy of a Skill: Triple-Interface Design and the Structural Determinants of Agentic-Artifact Adoption", authors: "Boussioux, Zhao, Cho*", city: "Lisbon, Portugal", lat: 38.72, lng: -9.14 },
+    { date: "2026-12-09", displayDate: "2026-12", venue: "Stanford AI+HEALTH Conference (AI+HEALTH 2026)", title: "The Verification Tax and the Routinization Dividend: How Ambient AI Scribes Reshape Physician Work", authors: "Hertelendy*, Cho, Zhao, Li", city: "Stanford, CA (virtual)", lat: 37.43, lng: -122.17 },
     { date: "2026-11-21", displayDate: "2026-11", venue: "Decision Sciences Institute Annual Meeting (DSI 2026)", title: "The Verification Tax and the Routinization Dividend: How Ambient AI Scribes Reshape Physician Work", authors: "Hertelendy, Cho, Zhao*, Li", city: "San Francisco, CA", lat: 37.77, lng: -122.42 },
     { date: "2026-11-21", displayDate: "2026-11", venue: "Decision Sciences Institute Annual Meeting (DSI 2026)", title: "Making the Invisible Visible: Computational Process Tracing of Human-GenAI Collaboration", authors: "Zhao*, Cho, Aaltonen, Straub", city: "San Francisco, CA", lat: 37.77, lng: -122.42 },
     { date: "2026-11-21", displayDate: "2026-11", venue: "Decision Sciences Institute Annual Meeting (DSI 2026)", title: "One Tool, One Taste? How Vibe Coding Trades Collective Diversity for Individual Creativity", authors: "Boussioux*, Zhao, Cho", city: "San Francisco, CA", lat: 37.77, lng: -122.42 },
