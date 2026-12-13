@@ -15,9 +15,7 @@ window.CV = {
       { group: "AI Index & Methods", items: [] },
     ],
     methods: [
-      { group: "Mixed Methods", items: ["Experiments", "Econometrics", "Survey"] },
-      { group: "Computational", items: ["Machine Learning", "Text Mining", "Sequence Modeling"] },
-      { group: "Theory", items: ["Computational Theory Construction"] },
+      { group: "Methods", items: ["Experiments", "Econometrics", "Survey", "Machine Learning", "Computational Theory Construction"] },
     ],
   },
 
@@ -209,9 +207,9 @@ window.CV = {
   ],
 
   education: [
-    { school: "Temple University", loc: "Philadelphia, PA", degree: "Ph.D., Business\nAdministration", detail: "Concentrated in Management Information Systems", years: "2021–2025" },
-    { school: "University of Connecticut", loc: "Hartford, CT", degree: "M.S., Business Analytics & Project Management", detail: "Highest GPA in program history", years: "2019–2021" },
-    { school: "University of Nottingham", loc: "UK & China", degree: "B.S., International Business Economics", detail: "First-Class Honours · Ranked 3 / 334", years: "2015–2019" },
+    { school: "Temple University", loc: "Philadelphia, PA", degree: "PhD in Management Information Systems", years: "2021–2025" },
+    { school: "University of Connecticut", loc: "Hartford, CT", degree: "MS in Business Analytics and Project Management", years: "2019–2021" },
+    { school: "University of Nottingham", loc: "UK and China", degree: "BS in International Business Economics", years: "2015–2019" },
   ],
 
   teachingPhilosophy: 'I use a Minimal Variable Product (MVP) strategy in class to boost curiosity, confidence, and the ability to ask meaningful questions, so students can become the Most Valuable Player (MVP) at work.',

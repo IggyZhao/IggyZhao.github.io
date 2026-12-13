@@ -1,0 +1,104 @@
+/* ==========================================================
+   Palettes (December 2026 proposal). Loaded last.
+   Camel (default): warm white page, espresso bands, camel accent
+   Espresso: the same palette at night, chosen with the top-bar toggle
+   The opening screen is always the dark door field; the talks
+   map and the contact band are black bands in A and C.
+   ========================================================== */
+:root {
+  /* M1 Camel (default): warm white page, espresso bands, camel accent */
+  --paper: #FBF8F4;
+  --paper-2: #F2EBE2;
+  --ink: #1E1714;
+  --ink-soft: #46392F;
+  --muted: #7A6A5E;
+  --line: rgba(30,23,20,0.16);
+  --line-2: rgba(30,23,20,0.08);
+  --accent: #C0915F;        /* camel: large type, dots, fields */
+  --accent-ink: #8A5A34;    /* caramel: small text and links */
+  --accent-2: #C0915F;
+  --door: #171310;
+  --band: #1E1714;
+  --band-2: #2A211C;
+  --band-ink: #F3EBE0;
+  --amber: var(--accent-ink);
+  --amber-soft: var(--accent);
+  --coral: var(--accent);
+  --teal: var(--ink);
+  --globe-body: #2E241F;
+  --globe-land: rgba(243,235,224,0.5);
+}
+/* M3 Espresso: the whole site dark, camel accent */
+:root[data-palette="espresso"] {
+  --paper: #1A1512;
+  --paper-2: #251E19;
+  --ink: #F3EBE0;
+  --ink-soft: #D5C8B8;
+  --muted: #9C8D7F;
+  --line: rgba(243,235,224,0.18);
+  --line-2: rgba(243,235,224,0.09);
+  --accent: #C9A06F;
+  --accent-ink: #D4AC7C;
+  --band: #120E0C;
+}
+html, body { background: var(--paper); color: var(--ink); }
+
+/* black bands: the map and the contact. Variables are rescoped so
+   everything inside (globe, list, tabs) turns light-on-dark on its own. */
+.map-section, .contact, footer {
+  --paper: var(--band);
+  --paper-2: var(--band-2);
+  --ink: var(--band-ink);
+  --ink-soft: #D5C8B8;
+  --muted: #9C8D7F;
+  --line: rgba(243,235,224,0.18);
+  --line-2: rgba(243,235,224,0.09);
+  --accent-ink: var(--accent);
+  background: var(--band); color: var(--ink);
+}
+.map-section .section-title, .contact .contact-big { border-top-color: var(--ink); }
+.map-bg svg g { fill: rgba(243,235,224,0.35); }
+.contact { padding-bottom: 96px; }
+footer { border-top: 1px solid var(--line); }
+
+/* accent used for one thing at a time: status, links, highlights */
+.pub-status { background: var(--ink); color: var(--paper); }
+.pub-target { display: block; font-weight: 600; font-size: 12.5px; color: var(--accent-ink); margin-bottom: 2px; }
+.pub-link { color: var(--accent-ink); border-bottom-color: var(--accent-ink); }
+.pillar-papers { display: block; margin-top: 14px; font-size: 14px; line-height: 1.5; color: var(--accent-ink); }
+.pillar-papers:hover { text-decoration: underline; }
+.teach-philosophy strong { color: var(--accent-ink); }
+.course-code .rating { background: var(--accent); color: #1E1714; font-weight: 600; }
+.hs-links a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+.section-title::after { content: "."; color: var(--accent); }
+.contact-big::after { content: "."; color: var(--accent); }
+.honors-inst { background: var(--paper-2); }
+::selection { background: var(--accent); color: #fff; }
+
+/* light / dark toggle in the top bar */
+.tb-mode {
+  margin-left: 6px; padding: 6px 12px; min-height: 32px; cursor: pointer;
+  font: inherit; font-weight: 500; color: inherit; background: transparent;
+  border: 1px solid currentColor; border-radius: 999px;
+}
+.tb-mode:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+/* honors on one line: name, issuer */
+.ht-main { display: block; }
+.ht-name, .ht-issuer { display: inline; }
+.ht-issuer { color: var(--muted); font-size: 16px; }
+/* warm the opening screen to the espresso door */
+.hero.hero-swiss { background: var(--door); }
+.hs-name { color: #F3EBE0; }
+.hs-role { color: rgba(243,235,224,.82); }
+.hs-links a { color: #F3EBE0; border-bottom-color: rgba(243,235,224,.45); }
+.hs-ghost text { stroke: rgba(192,145,95,.35); }
+.lead-statement em { color: var(--accent-ink); font-style: normal; }
+.pillar-body em { font-style: normal; font-weight: 600; color: var(--ink); }
+/* one rhythm for every section */
+section.block { padding-top: 112px; padding-bottom: 96px; }
+.map-section { padding-top: 112px; padding-bottom: 96px; }
+.pub-group:last-child, .media-list, .honors-misc { margin-bottom: 0; }
+#service .service-section:last-child { margin-bottom: 0; }
+.pillars { margin-bottom: 0; }
+.topbar-formal { gap: 20px; }
+.topbar-formal .tb-nav { margin-left: auto; }

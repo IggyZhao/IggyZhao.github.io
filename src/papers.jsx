@@ -21,8 +21,6 @@ function OrbitMark() {
 }
 
 function PapersSection() {
-  const [filter, setFilter] = useState("all");
-  const [open, setOpen] = useState(null);
 
   const all = useMemo(() => {
     const w = window.CV.workingPapers.map(p => ({...p, kind:"under"}));
@@ -31,95 +29,52 @@ function PapersSection() {
     return [...w, ...ip, ...pub];
   }, []);
 
-  const filtered = filter === "all" ? all : all.filter(p => p.kind === filter);
-  const label = { under: "Working Paper", progress: "Work in Progress", published: "Published", all: "All" };
-  const statusLabel = { under: "Working Paper", progress: "In Progress", published: "Published" };
+  const label = { under: "Working Paper", progress: "Work in Progress", published: "Published" };
+  const statusLabel = label;
+  const groups = [
+    { k: "under", title: "Working papers" },
+    { k: "progress", title: "Work in progress" },
+    { k: "published", title: "Published" },
+  ];
+  const isTarget = (p) => p.kind === "progress" || /preparation|drafting|conceptual|experiment/i.test(p.status || "");
+  // Bold the site owner's name in the author line.
+  const authors = (a) => a.split(/(Zhao, Z\.)/).map((t, i) => t === "Zhao, Z." ? <strong key={i}>{t}</strong> : t);
 
   return (
     <section className="block" id="research">
       <div className="section-head reveal">
         <div className="section-num">(02) — Research</div>
-        <h2 className="section-title">Selected <em>work.</em></h2>
+        <h2 className="section-title">Papers</h2>
       </div>
 
-      <div className="reveal">
-        <div className="paper-filters">
-          {["all","under","progress","published"].map(k => (
-            <button key={k} className={`paper-filter ${filter===k?"active":""}`} onClick={() => setFilter(k)}>
-              {label[k]} ({k==="all"?all.length:all.filter(p=>p.kind===k).length})
-            </button>
-          ))}
-        </div>
-
-        <div className="papers-grid">
-          {filtered.map((p, i) => (
-            <div key={`${filter}-${p.id||i}`} className={`paper-card ${p.figure ? "has-mark" : ""}`} onClick={() => setOpen(p)}>
-              {p.figure && <PaperMark id={p.figure}/>}
-              <div className={`paper-stamp ${p.kind}`}>
-                <span className="status-dot"/>
-                <span>{statusLabel[p.kind]}</span>
-                <span style={{marginLeft:"auto", color:"var(--muted)"}}>→ {p.venue}</span>
-              </div>
-              <h3 className="paper-title">{p.title}</h3>
-              <div className="paper-authors">{p.authors}</div>
-              <div className="paper-venue">
-                <span className="venue-meta">
-                  {(p.status || p.year) && <span className="venue-name">{p.status || p.year}</span>}
-                  {p.link && (
-                    <a className="paper-link" href={p.link.url} target="_blank" rel="noopener noreferrer"
-                       onClick={(e) => e.stopPropagation()}>{p.link.label} ↗</a>
-                  )}
-                </span>
-                <span className="status">Read details →</span>
-              </div>
-            </div>
-          ))}
-        </div>
-      </div>
-
-      <div className={`paper-modal ${open?"open":""}`} onClick={(e) => { if (e.target === e.currentTarget) setOpen(null); }}>
-        {open && (
-          <div className={`paper-modal-inner ${open.figure ? "has-figure" : ""}`}>
-            <button className="paper-modal-close" onClick={() => setOpen(null)}>×</button>
-            <div className={`paper-stamp ${open.kind}`}>
-              <span className="status-dot"/>
-              <span>{statusLabel[open.kind]}</span>
-            </div>
-            <h3 className="mtitle">{open.title}</h3>
-            <div className="mauthors">{open.authors}</div>
-            {open.figure && window.FIGURES && window.FIGURES[open.figure] && (
-              <div className="mfigure">
-                <a className="mfigure-frame" href={open.figureUrl} target="_blank" rel="noopener noreferrer"
-                   title="Open the figure full screen"
-                   dangerouslySetInnerHTML={{__html: window.FIGURES[open.figure]}}/>
-                <div className="mfigure-cap">
-                  <span>One-page summary of the paper</span>
-                  <a href={open.figureUrl} target="_blank" rel="noopener noreferrer">Open full screen ↗</a>
-                </div>
-              </div>
-            )}
-            <dl className="mmeta">
-              <dt>Venue</dt><dd>{open.venue}</dd>
-              {open.status && <><dt>Status</dt><dd>{open.status}</dd></>}
-              {open.year && <><dt>Year</dt><dd>{open.year}</dd></>}
-            </dl>
-            {open.presented && open.presented.length > 0 && (
-              <div className="mpresented">
-                <h5>Presented at</h5>
-                <ul>{open.presented.map((v, i) => <li key={i}>{v}</li>)}</ul>
-              </div>
-            )}
-            {open.link && (
-              <div className="mlink">
-                <h5>Link</h5>
-                <a className="mlink-a" href={open.link.url} target="_blank" rel="noopener noreferrer">
-                  {open.link.label} ↗
-                </a>
-              </div>
-            )}
+      {groups.map(g => {
+        const list = all.filter(p => p.kind === g.k);
+        if (!list.length) return null;
+        return (
+          <div key={g.k} className="pub-group reveal">
+            <h3 className="pub-group-title">{g.title}</h3>
+            <ol className="pub-list">
+              {list.map((p, i) => (
+                <li key={p.id || i} className="pub">
+                  <div className="pub-body">
+                    <h4 className="pub-title">{p.title}</h4>
+                    <div className="pub-authors">{authors(p.authors)}</div>
+                    <div className="pub-meta">
+                      <span className="pub-venue">{isTarget(p) && <span className="pub-target">Target journal</span>}{p.venue}</span>
+                      {(p.status || p.year) && <span className="pub-status">{p.status || p.year}</span>}
+                      {p.link && (
+                        <a className="pub-link" href={p.link.url} target="_blank" rel="noopener noreferrer"
+                           onClick={(e) => e.stopPropagation()}>{p.link.label} ↗</a>
+                      )}
+                    </div>
+                  </div>
+                </li>
+              ))}
+            </ol>
           </div>
-        )}
-      </div>
+        );
+      })}
+
     </section>
   );
 }

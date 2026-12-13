@@ -6,7 +6,7 @@ function About() {
     <section className="block" id="about">
       <div className="section-head reveal">
         <div className="section-num">(01) — Research</div>
-        <h2 className="section-title">What I <em>study.</em></h2>
+        <h2 className="section-title">Research</h2>
       </div>
 
       {/* Primary statement — lead with the big idea */}
@@ -22,7 +22,7 @@ function About() {
         <div className="pillar">
           <div className="pillar-num">01</div>
           <div className="pillar-head">Generative &amp; Agentic AI</div>
-          <div className="pillar-body">Foundation models, copilots, autonomous agents — as research objects and as tools that change how humans work.</div>
+          <div className="pillar-body">Copilots and autonomous agents, as research objects and as tools that change how humans work.</div>
         </div>
         <div className="pillar">
           <div className="pillar-num">02</div>
@@ -35,31 +35,16 @@ function About() {
           <div className="pillar-body">New indicators and methods for measuring what AI systems actually do.</div>
         </div>
       </div>
-
-      {/* Methods — a single scrolling strip, no categories */}
-      <MethodsMarquee/>
     </section>
   );
 }
 
 function MethodsMarquee() {
   const items = window.CV.research.methods.flatMap(m => m.items);
-  const render = (arr) => arr.flatMap((w, i) => [
-    <span key={`w${i}`} className="mm-word">{w}</span>,
-    <span key={`s${i}`} className="mm-star">✦</span>
-  ]);
   return (
-    <div className="methods-marquee reveal">
-      <div className="mm-label">methods</div>
-      <div className="mm-rows">
-        <div className="mm-track">
-          <div className="mm-inner mm-ltr">
-            <span>{render(items)}</span>
-            <span>{render(items)}</span>
-            <span>{render(items)}</span>
-          </div>
-        </div>
-      </div>
+    <div className="methods-static reveal">
+      <div className="ms-label">Methods</div>
+      <ul className="ms-list">{items.map((w, i) => <li key={i}>{w}</li>)}</ul>
     </div>
   );
 }
@@ -69,15 +54,16 @@ function Education() {
     <section className="block" id="education">
       <div className="section-head reveal">
         <div className="section-num">(07) — Education</div>
-        <h2 className="section-title"><em>Education.</em></h2>
+        <h2 className="section-title">Education</h2>
       </div>
-      <div className="edu-grid">
+      <div className="edu-rows">
         {window.CV.education.map((e, i) => (
-          <div key={i} className="edu-card reveal">
-            <div className="edu-year">{e.years} · {e.loc}</div>
-            <div className="edu-degree">{e.degree.split("\n").map((ln, k) => (<React.Fragment key={k}>{k>0 && <br/>}{ln}</React.Fragment>))}</div>
-            <div className="edu-school">{e.school}</div>
-            <div className="edu-detail">{e.detail}</div>
+          <div key={i} className="edu-row reveal">
+            <div className="edu-when">{e.years}</div>
+            <div>
+              <div className="edu-degree">{e.degree}</div>
+              <div className="edu-school">{e.school}, {e.loc}</div>
+            </div>
           </div>
         ))}
       </div>
@@ -96,7 +82,7 @@ function Teaching() {
     <section className="block" id="teaching">
       <div className="section-head reveal">
         <div className="section-num">(04) — Teaching</div>
-        <h2 className="section-title"><em>Teaching.</em></h2>
+        <h2 className="section-title">Teaching</h2>
       </div>
 
       <div className="teach-intro reveal">
@@ -156,62 +142,92 @@ function Teaching() {
 
 function InvitedTalks() { return null; }
 
-function HonorBlock({ label, items, highlight }) {
+// "Name, Issuer (2025) — $5,000" -> { year, name, issuer, amount }
+function parseHonor(x) {
+  let t = x, year = "", amount = "";
+  const am = t.match(/\s+—\s+(\$[\d,]+)$/);
+  if (am) { amount = am[1]; t = t.slice(0, am.index); }
+  const yp = t.match(/\s*\((\d{4}(?:,\s*\d{4})*)\)\s*$/);
+  if (yp) { year = yp[1].replace(/\s+/g, " "); t = t.slice(0, yp.index); }
+  else {
+    const yt = t.match(/(\d{4})$/) || t.match(/^(\d{4})\b/);
+    if (yt) year = yt[1];
+  }
+  const cut = t.indexOf(", ");
+  const name = cut > 0 ? t.slice(0, cut) : t;
+  const issuer = cut > 0 ? t.slice(cut + 2) : "";
+  return { year, name, issuer, amount };
+}
+
+function HonorTable({ items, money }) {
+  return (
+    <ul className={`htable ${money ? "has-amount" : ""}`}>
+      {items.map((x, i) => {
+        const h = parseHonor(x);
+        return (
+          <li key={i}>
+            <span className="ht-year">{h.year}</span>
+            <span className="ht-main">
+              <span className="ht-name">{h.name}</span>
+              {h.issuer && <span className="ht-issuer">, {h.issuer.replace(new RegExp("\\s*" + h.year + "$"), "")}</span>}
+            </span>
+            {money && <span className="ht-amount">{h.amount}</span>}
+          </li>
+        );
+      })}
+    </ul>
+  );
+}
+
+function HonorBlock({ label, items }) {
   if (!items || items.length === 0) return null;
   return (
     <div className="honor-block">
-      <div className="honor-block-label">
-        <span>{label}</span>
-        <span className="honor-count">{items.length}</span>
-      </div>
-      <ul className={`honor-list ${highlight?"highlight":""}`}>
-        {items.map((x, i) => <li key={i}>{x}</li>)}
-      </ul>
+      <h3 className="hb-label">{label}</h3>
+      <HonorTable items={items} money={items.some(x => /\$/.test(x))}/>
     </div>
   );
 }
 
 function Honors() {
   const h = window.CV.honors;
+  const media = h.media.map(x => { const [src, when] = x.split(" — "); return { src, when }; });
   return (
     <section className="block" id="honors">
       <div className="section-head reveal">
         <div className="section-num">(05) — Honors</div>
-        <h2 className="section-title"><em>Honors</em> &amp; awards.</h2>
+        <h2 className="section-title">Honors and Awards</h2>
       </div>
 
-      {/* Hero: honors and grants side-by-side */}
-      <div className="honors-hero reveal">
-        <div className="hh-col">
-          <div className="hh-label">Research honors</div>
-          <ul className="hh-list hh-list-single">
-            {h.researchHonors.map((x, i) => <li key={i}>{x}</li>)}
-          </ul>
+      <div className="honors-lead reveal">
+        <div className="hl-col">
+          <h3 className="hl-label">Research honors</h3>
+          <HonorTable items={h.researchHonors}/>
         </div>
-        <div className="hh-col">
-          <div className="hh-label">Research grants</div>
-          <ul className="hh-list hh-list-single">
-            {h.researchGrants.map((x, i) => <li key={i}>{x}</li>)}
-          </ul>
+        <div className="hl-col">
+          <h3 className="hl-label">Research grants</h3>
+          <HonorTable items={h.researchGrants} money/>
         </div>
       </div>
 
-      {/* Institutional honors: FIU + Temple stacked left, UConn + UoN stacked right */}
-      <div className="honors-institutions reveal">
-        <div className="honors-col-stack">
+      <h3 className="honors-sub reveal">Awards and funding by institution</h3>
+      <div className="honors-inst reveal">
+        <div className="hi-col">
           <HonorBlock label="Florida International University" items={h.fiu}/>
           <HonorBlock label="Temple University" items={h.temple}/>
         </div>
-        <div className="honors-col-stack">
+        <div className="hi-col">
           <HonorBlock label="University of Connecticut" items={h.uconn}/>
           <HonorBlock label="University of Nottingham" items={h.nottingham}/>
         </div>
       </div>
 
-      {/* Footer strip: media */}
-      <div className="honors-misc reveal">
-        <HonorBlock label="Media coverage" items={h.media}/>
-      </div>
+      <h3 className="honors-sub reveal">Media coverage</h3>
+      <ul className="media-list reveal">
+        {media.map((m, i) => (
+          <li key={i}><span className="mc-src">{m.src}</span>{m.when && <span className="mc-when">{m.when}</span>}</li>
+        ))}
+      </ul>
     </section>
   );
 }
@@ -223,7 +239,7 @@ function Service() {
     <section className="block" id="service">
       <div className="section-head reveal">
         <div className="section-num">(06) — Service</div>
-        <h2 className="section-title"><em>Service.</em></h2>
+        <h2 className="section-title">Service</h2>
       </div>
 
       {/* Summary strip — clean stats at the top */}
@@ -300,7 +316,7 @@ function Contact() {
         <div className="section-num">(08) — Contact</div><div/>
       </div>
       <h2 className="contact-big reveal">
-        Get in <em>touch.</em>
+        Contact
       </h2>
       <div className="contact-meta">
         <div><h6>Office</h6><p>Florida International University<br/>College of Business<br/>11200 SW 8th St<br/>Miami, FL 33199</p></div>
@@ -331,21 +347,19 @@ function Topbar() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
   return (
-    <div className="topbar">
-      <div className="left">
+    <div className="topbar topbar-formal">
+      <a className="mark" href="#top">Ziyi (Iggy) Zhao</a>
+      <nav className="tb-nav">
         <a href="#about">Research</a>
         <a href="#research">Papers</a>
-        <a href="#map">Map</a>
+        <a href="#map">Talks</a>
         <a href="#teaching">Teaching</a>
         <a href="#honors">Honors</a>
+        <a href="#service">Service</a>
         <a href="#education">Education</a>
         <a href="#contact">Contact</a>
-      </div>
-      <div className="mark">Ziyi (Iggy) Zhao</div>
-      <div className="right">
-        <span>Now / {sec}</span>
-        <a href="mailto:ziyzhao@fiu.edu">↗ Email</a>
-      </div>
+      </nav>
+      <ModeToggle/>
     </div>
   );
 }
@@ -416,4 +430,23 @@ function Tweaks() {
   );
 }
 
-Object.assign(window, { About, Education, Teaching, InvitedTalks, Honors, Service, Contact, Topbar, Reveal, Tweaks });
+// Two views: Camel (default) and Espresso. A visitor's choice is remembered on their device.
+function ModeToggle() {
+  const read = () => { try { return localStorage.getItem("palette") === "espresso" ? "espresso" : "camel"; } catch (e) { return "camel"; } };
+  const [mode, setMode] = useState(read);
+  React.useEffect(() => {
+    if (mode === "espresso") document.documentElement.setAttribute("data-palette", "espresso");
+    else document.documentElement.removeAttribute("data-palette");
+    try { localStorage.setItem("palette", mode); } catch (e) {}
+    window.dispatchEvent(new Event("palettechange"));
+  }, [mode]);
+  const next = mode === "espresso" ? "camel" : "espresso";
+  return (
+    <button type="button" className="tb-mode" onClick={() => setMode(next)}
+            aria-label={mode === "espresso" ? "Switch to the light view" : "Switch to the dark view"}>
+      {mode === "espresso" ? "Light" : "Dark"}
+    </button>
+  );
+}
+
+Object.assign(window, { ModeToggle, About, Education, Teaching, InvitedTalks, Honors, Service, Contact, Topbar, Reveal, Tweaks });

@@ -139,7 +139,7 @@ function MapSection() {
     <section className="map-section" id="map">
       <div className="section-head reveal">
         <div className="section-num">(03) — Appearances</div>
-        <h2 className="section-title">Where the <em>work</em> has travelled.</h2>
+        <h2 className="section-title">Where the work has travelled</h2>
       </div>
 
       <div className={`map-layout reveal ${isDesktop && globeReady && !globeFailed ? "has-globe" : ""}`}>
@@ -330,6 +330,17 @@ function MapSection() {
 }
 
 // 3D globe view — globe.gl (Three.js) + hex-dotted land to echo the flat map's aesthetic.
+// Globe colours come from the page palette (CSS variables on the map section).
+function globePalette(el) {
+  const cs = getComputedStyle(el.closest(".map-section") || document.documentElement);
+  const v = (k, d) => (cs.getPropertyValue(k) || "").trim() || d;
+  const hex = v("--accent", "#B8743A");
+  const n = parseInt(hex.replace("#", ""), 16);
+  const rgb = `${(n >> 16) & 255},${(n >> 8) & 255},${n & 255}`;
+  return { accent: hex, rgb, dim: v("--accent-2", hex), body: v("--globe-body", "#CFC4AD"),
+           land: v("--globe-land", "rgba(20,18,16,0.6)"), tipBg: v("--paper", "#fff"), tipInk: v("--ink", "#111") };
+}
+
 function GlobeView({ cities, active, onSelect, onFail }) {
   const mountRef = useRef(null);
   const worldRef = useRef(null);
@@ -348,17 +359,17 @@ function GlobeView({ cities, active, onSelect, onFail }) {
     const world = window.Globe()(el)
       .backgroundColor("rgba(0,0,0,0)")
       .showAtmosphere(true)
-      .atmosphereColor("#B8743A")
+      .atmosphereColor(globePalette(el).accent)
       .atmosphereAltitude(0.16)
       .pointsData(cities)
       .pointLat(d => d.lat)
       .pointLng(d => d.lng)
-      .pointColor(d => (d.city === active ? "#B8743A" : "#A85643"))
+      .pointColor(d => (d.city === active ? globePalette(el).accent : globePalette(el).dim))
       .pointAltitude(0.012)
       .pointRadius(1.2)
       .pointLabel(d =>
-        `<div style="font:500 10px/1 'JetBrains Mono',ui-monospace,monospace;`+
-        `padding:7px 11px;background:#F4EFE6;color:#141210;letter-spacing:.14em;`+
+        `<div style="font:500 12px/1 Inter,system-ui,sans-serif;`+
+        `padding:8px 12px;background:${globePalette(el).tipBg};color:${globePalette(el).tipInk};letter-spacing:.04em;`+
         `text-transform:uppercase;border:1px solid rgba(20,18,16,0.14);`+
         `box-shadow:0 8px 22px rgba(20,18,16,0.18);">`+
         `${d.city.split(",")[0]} · ${d.items.length} ${d.items.length===1?"talk":"talks"}</div>`
@@ -368,14 +379,14 @@ function GlobeView({ cities, active, onSelect, onFail }) {
       .ringsData(cities)
       .ringLat(d => d.lat)
       .ringLng(d => d.lng)
-      .ringColor(() => t => `rgba(184,116,58,${1 - t})`)
+      .ringColor(() => t => `rgba(${globePalette(el).rgb},${1 - t})`)
       .ringMaxRadius(2.2)
       .ringPropagationSpeed(1.2)
       .ringRepeatPeriod(2400)
       .arcsData(arcs)
       .arcStartLat(d => d.startLat).arcStartLng(d => d.startLng)
       .arcEndLat(d => d.endLat).arcEndLng(d => d.endLng)
-      .arcColor(() => ["rgba(184,116,58,0)", "rgba(184,116,58,0.8)", "rgba(184,116,58,0)"])
+      .arcColor(() => { const c = globePalette(el).rgb; return [`rgba(${c},0)`, `rgba(${c},0.8)`, `rgba(${c},0)`]; })
       .arcStroke(0.35)
       .arcDashLength(0.45)
       .arcDashGap(0.25)
@@ -385,7 +396,7 @@ function GlobeView({ cities, active, onSelect, onFail }) {
     // Tint globe material to match paper palette.
     try {
       const mat = world.globeMaterial();
-      if (mat && mat.color && mat.color.set) mat.color.set("#CFC4AD");
+      if (mat && mat.color && mat.color.set) mat.color.set(globePalette(el).body);
     } catch (e) {}
 
     // Controls: slow auto-rotate, drag to rotate, no scroll-zoom hijack.
@@ -404,7 +415,7 @@ function GlobeView({ cities, active, onSelect, onFail }) {
     world.pointOfView({ lat: 22, lng: -55, altitude: 2.9 }, 0);
 
     // Load dotted land polygons (async).
-    fetch("https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_admin_0_countries.geojson")
+    fetch("assets/countries.geojson") // Natural Earth 110m countries, bundled (outlines only)
       .then(r => (r.ok ? r.json() : null))
       .then(data => {
         if (!data || !worldRef.current) return;
@@ -412,11 +423,26 @@ function GlobeView({ cities, active, onSelect, onFail }) {
           .hexPolygonResolution(3)
           .hexPolygonMargin(0.35)
           .hexPolygonUseDots(true)
-          .hexPolygonColor(() => "rgba(20,18,16,0.6)");
+          .hexPolygonColor(() => globePalette(el).land);
       })
       .catch(() => {});
 
     worldRef.current = world;
+
+    // Repaint when the palette changes (prototype palette switcher).
+    const repaint = () => {
+      const P = globePalette(el);
+      try {
+        world.atmosphereColor(P.accent)
+          .pointColor(d => (d.city === worldRef.currentActive ? P.accent : P.dim))
+          .ringColor(() => t => `rgba(${P.rgb},${1 - t})`)
+          .arcColor(() => [`rgba(${P.rgb},0)`, `rgba(${P.rgb},0.8)`, `rgba(${P.rgb},0)`])
+          .hexPolygonColor(() => P.land);
+        const m = world.globeMaterial(); if (m && m.color) m.color.set(P.body);
+      } catch (e) {}
+    };
+    window.addEventListener("palettechange", repaint);
+    worldRef.repaint = repaint;
 
     } catch (e) {
       // WebGL/driver/library failure: drop back to the flat SVG map instead of losing the section.
@@ -427,6 +453,7 @@ function GlobeView({ cities, active, onSelect, onFail }) {
 
     return () => {
       try { if (ro) ro.disconnect(); } catch (e) {}
+      if (worldRef.repaint) window.removeEventListener("palettechange", worldRef.repaint);
       if (worldRef.current && worldRef.current._destructor) {
         try { worldRef.current._destructor(); } catch (e) {}
       }
@@ -440,7 +467,8 @@ function GlobeView({ cities, active, onSelect, onFail }) {
     const w = worldRef.current;
     if (!w) return;
     try {
-      w.pointColor(d => (d.city === active ? "#B8743A" : "#A85643"));
+      worldRef.currentActive = active;
+      w.pointColor(d => (d.city === active ? globePalette(mountRef.current).accent : globePalette(mountRef.current).dim));
       if (active) {
         w.controls().autoRotate = false;
         const c = cities.find(x => x.city === active);
