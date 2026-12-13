@@ -102,3 +102,20 @@ section.block { padding-top: 112px; padding-bottom: 96px; }
 .pillars { margin-bottom: 0; }
 .topbar-formal { gap: 20px; }
 .topbar-formal .tb-nav { margin-left: auto; }
+
+/* Wide screens: name and photo stay together inside the content frame;
+   extra width becomes dark margin on both sides. */
+.hs-photo { right: max(0px, calc(var(--gut) - 120px)); }
+.hs-ghost { left: calc(var(--gut) + 150px); }
+@media (min-width: 1441px) {
+  .hs-photo {
+    -webkit-mask-image: linear-gradient(to right, transparent 0, #000 34%, #000 82%, transparent 100%),
+                        linear-gradient(to top, transparent 0, #000 22%, #000 80%, transparent 100%);
+    mask-image: linear-gradient(to right, transparent 0, #000 34%, #000 82%, transparent 100%),
+                linear-gradient(to top, transparent 0, #000 22%, #000 80%, transparent 100%);
+  }
+}
+@media (max-width: 1000px) { .hs-photo { right: 0; } }
+/* keep the 1440 composition on big screens: photo never wider than 700px */
+.hs-photo { top: auto; bottom: 0; height: auto; width: min(75vh, 700px, 64vw); aspect-ratio: 3 / 4; max-width: none; }
+@media (max-width: 1000px) { .hs-photo { top: 0; height: 100%; width: 100%; aspect-ratio: auto; } }

@@ -1,0 +1,26 @@
+/* ==========================================================
+   Page-turn feel (December 2026). Every top-level section is a
+   sheet: it sticks when its bottom reaches the screen, and the
+   next sheet slides up over it while it dims and recedes.
+   Sheets.jsx logic lives in sections.jsx (Sheets component).
+   Desktop and tablet only; off under reduced motion.
+   ========================================================== */
+html, body { overflow-x: clip; }   /* hidden would break position: sticky */
+
+@media (min-width: 761px) and (prefers-reduced-motion: no-preference) {
+  #root > .sheet {
+    position: sticky; z-index: 2;
+    transform-origin: 50% 0;
+    transform: scale(calc(1 - var(--cover, 0) * 0.035));
+    will-change: transform;
+  }
+  #root > .sheet::after {
+    content: ""; position: absolute; inset: 0; pointer-events: none; z-index: 50;
+    background: #2A1A10; opacity: calc(var(--cover, 0) * 0.32);
+  }
+  #root > .sheet + .sheet { box-shadow: 0 -28px 60px rgba(13, 10, 8, 0.28); }
+  #root > .hero.sheet { z-index: 1; }
+}
+@media (min-width: 761px) and (prefers-reduced-motion: no-preference) {
+  footer { position: relative; z-index: 3; }
+}

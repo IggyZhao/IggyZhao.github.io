@@ -449,4 +449,59 @@ function ModeToggle() {
   );
 }
 
-Object.assign(window, { ModeToggle, About, Education, Teaching, InvitedTalks, Honors, Service, Contact, Topbar, Reveal, Tweaks });
+
+// Page-turn feel: each top-level section is a sheet. It sticks once its bottom
+// reaches the screen, and the next sheet slides up over it while it dims and
+// recedes (styles in sheets.css). Nav links jump to each sheet's resting place.
+function Sheets() {
+  React.useEffect(() => {
+    const root = document.getElementById("root");
+    const on = () => window.matchMedia("(min-width: 761px) and (prefers-reduced-motion: no-preference)").matches;
+    let sheets = [], tops = [], raf = 0;
+    const collect = () => {
+      sheets = [...root.children].filter(e => e.matches("header.hero, section"));
+      sheets.forEach(e => e.classList.add("sheet"));
+      layout();
+    };
+    const layout = () => {
+      const h = window.innerHeight;
+      let y = root.getBoundingClientRect().top + window.scrollY; // root is never sticky, unlike the sheets
+      tops = sheets.map(e => { const t = y; y += e.offsetHeight; e.style.top = on() ? Math.min(0, h - e.offsetHeight) + "px" : ""; return t; });
+      paint();
+    };
+    const paint = () => {
+      raf = 0;
+      const h = window.innerHeight;
+      sheets.forEach((e, i) => {
+        const next = sheets[i + 1];
+        let c = 0;
+        if (on() && next) c = Math.max(0, Math.min(1, 1 - next.getBoundingClientRect().top / h));
+        e.style.setProperty("--cover", c.toFixed(3));
+      });
+    };
+    const onScroll = () => { if (!raf) raf = requestAnimationFrame(paint); };
+    const onClick = ev => {
+      const a = ev.target.closest && ev.target.closest('a[href^="#"]');
+      if (!a) return;
+      const i = sheets.findIndex(e => "#" + e.id === a.getAttribute("href"));
+      if (i < 0) return;
+      ev.preventDefault();
+      window.scrollTo({ top: tops[i], behavior: "smooth" });
+      history.replaceState(null, "", a.getAttribute("href"));
+    };
+    collect();
+    const ro = new ResizeObserver(layout);
+    const watch = () => sheets.forEach(e => ro.observe(e));
+    watch();
+    const mo = new MutationObserver(() => { collect(); ro.disconnect(); watch(); });
+    mo.observe(root, { childList: true });
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", layout);
+    document.addEventListener("click", onClick);
+    if (location.hash) { const i = sheets.findIndex(e => "#" + e.id === location.hash); if (i > 0) setTimeout(() => window.scrollTo(0, tops[i]), 300); }
+    return () => { ro.disconnect(); mo.disconnect(); window.removeEventListener("scroll", onScroll); window.removeEventListener("resize", layout); document.removeEventListener("click", onClick); };
+  }, []);
+  return null;
+}
+
+Object.assign(window, { Sheets, ModeToggle, About, Education, Teaching, InvitedTalks, Honors, Service, Contact, Topbar, Reveal, Tweaks });

@@ -1,5 +1,5 @@
 // Hero: Swiss lockup. Staggered name on a 12-column grid, two short text
-// blocks, black-and-white FIU portrait, a faint outlined Z behind. No animation.
+// blocks, the FIU portrait in color on a dark field, a faint outlined Z behind.
 function Hero3D() {
   return (
     <header className="hero hero-swiss" id="top">
@@ -24,7 +24,6 @@ function Hero3D() {
       </ul>
 
       <figure className="hs-photo">
-        <figcaption>Miami, Florida</figcaption>
         <img src="assets/portrait-fiu-warm.jpg" alt="Portrait of Ziyi Zhao" />
       </figure>
     </header>
