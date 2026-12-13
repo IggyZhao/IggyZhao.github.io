@@ -170,6 +170,9 @@ section.block { border-top: 0; padding-top: 128px; }
 @media (max-width: 760px) {
   .hs-name { left: 20px; font-size: 22vw; }
   .hs-role, .hs-links { left: 20px; right: 20px; }
+  .hs-links { bottom: 5vh; }
+  .hs-role { font-size: 15px; bottom: calc(5vh + 112px); }
+  .hs-name { bottom: calc(5vh + 236px); }
 }
 @media (prefers-reduced-motion: reduce) {
   .hs-photo, .hs-photo img, .hs-ghost, .hs-name, .hs-role, .hs-links { animation: none; }

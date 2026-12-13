@@ -14,7 +14,7 @@ function Hero3D() {
 
       <p className="hs-role">
         Assistant Professor of Information Systems and Business Analytics,
-        College of Business, Florida International University.
+        College of Business, Florida International University, Miami, Florida, United States.
       </p>
 
       <ul className="hs-links">
