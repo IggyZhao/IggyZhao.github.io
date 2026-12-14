@@ -11,13 +11,13 @@ html, body { overflow-x: clip; }   /* hidden would break position: sticky */
   #root > .sheet {
     position: sticky; z-index: 2;
     transform-origin: 50% 0;
-    transform: scale(calc(1 - var(--cover, 0) * 0.035));
-    will-change: transform;
   }
   #root > .sheet::after {
     content: ""; position: absolute; inset: 0; pointer-events: none; z-index: 50;
     background: #2A1A10; opacity: calc(var(--cover, 0) * 0.32);
   }
+  /* shrink only while being covered; a resting page has no transform, so text stays sharp */
+  #root > .sheet.covering { transform: scale(calc(1 - var(--cover, 0) * 0.035)); }
   #root > .sheet + .sheet { box-shadow: 0 -28px 60px rgba(13, 10, 8, 0.28); }
   #root > .hero.sheet { z-index: 1; }
 }

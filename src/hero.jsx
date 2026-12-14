@@ -24,7 +24,7 @@ function Hero3D() {
       </ul>
 
       <figure className="hs-photo">
-        <img src="assets/portrait-fiu-warm.jpg" alt="Portrait of Ziyi Zhao" />
+        <img src="assets/portrait-fiu-warm-hd.jpg" alt="Portrait of Ziyi Zhao" />
       </figure>
     </header>
   );

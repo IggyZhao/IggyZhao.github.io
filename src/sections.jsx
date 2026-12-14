@@ -189,6 +189,18 @@ function HonorBlock({ label, items }) {
   );
 }
 
+// One honors group = one full-width row: label on the left, items on the right,
+// so every item fits on one line (same grid as the paper list).
+function HGroup({ label, items, money }) {
+  if (!items || items.length === 0) return null;
+  return (
+    <div className="hgroup reveal">
+      <h3 className="hg-label">{label}</h3>
+      <HonorTable items={items} money={money || items.some(x => /\$/.test(x))}/>
+    </div>
+  );
+}
+
 function Honors() {
   const h = window.CV.honors;
   const media = h.media.map(x => { const [src, when] = x.split(" — "); return { src, when }; });
@@ -199,27 +211,17 @@ function Honors() {
         <h2 className="section-title">Honors and Awards</h2>
       </div>
 
-      <div className="honors-lead reveal">
-        <div className="hl-col">
-          <h3 className="hl-label">Research honors</h3>
-          <HonorTable items={h.researchHonors}/>
-        </div>
-        <div className="hl-col">
-          <h3 className="hl-label">Research grants</h3>
-          <HonorTable items={h.researchGrants} money/>
-        </div>
+      <div className="hgroups">
+        <HGroup label="Research honors" items={h.researchHonors}/>
+        <HGroup label="Research grants" items={h.researchGrants} money/>
       </div>
 
       <h3 className="honors-sub reveal">Awards and funding by institution</h3>
-      <div className="honors-inst reveal">
-        <div className="hi-col">
-          <HonorBlock label="Florida International University" items={h.fiu}/>
-          <HonorBlock label="Temple University" items={h.temple}/>
-        </div>
-        <div className="hi-col">
-          <HonorBlock label="University of Connecticut" items={h.uconn}/>
-          <HonorBlock label="University of Nottingham" items={h.nottingham}/>
-        </div>
+      <div className="hgroups">
+        <HGroup label="Florida International University" items={h.fiu}/>
+        <HGroup label="Temple University" items={h.temple}/>
+        <HGroup label="University of Connecticut" items={h.uconn}/>
+        <HGroup label="University of Nottingham" items={h.nottingham}/>
       </div>
 
       <h3 className="honors-sub reveal">Media coverage</h3>
@@ -477,6 +479,7 @@ function Sheets() {
         let c = 0;
         if (on() && next) c = Math.max(0, Math.min(1, 1 - next.getBoundingClientRect().top / h));
         e.style.setProperty("--cover", c.toFixed(3));
+        e.classList.toggle("covering", c > 0.002);
       });
     };
     const onScroll = () => { if (!raf) raf = requestAnimationFrame(paint); };
