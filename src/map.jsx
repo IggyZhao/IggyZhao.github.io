@@ -80,6 +80,7 @@ function MapSection() {
       "Philadelphia, PA": [39.95, -75.17],
       "Hoboken, NJ": [40.74, -74.03],
       "Miami, FL": [25.76, -80.19],
+      "Coral Gables, FL": [25.72, -80.28],
       "Atlanta, GA": [33.75, -84.39],
       "Bethlehem, PA": [40.62, -75.37],
       "Virtual": [null, null],

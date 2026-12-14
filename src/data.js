@@ -117,11 +117,11 @@ window.CV = {
       venue: "Management Science",
     },
     {
-      id: "skillartifacts",
-      authors: "Zhao, Z., Cho, K., & Aaltonen, A.",
-      title: "Skills as Artifacts",
-      status: "Conceptualizing",
-      venue: "MIS Quarterly",
+      id: "workflow",
+      authors: "Boussioux, L., Cho, K., Poulidis, S., & Zhao, Z. (alphabetical order).",
+      title: "The Human-AI Division of Labor in Reusable Workflows",
+      status: "Preparation to Submission",
+      venue: "Nature Human Behaviour",
     },
     // <<< cvsync:inProgress:end >>>
   ],
@@ -193,6 +193,7 @@ window.CV = {
   ],
 
   invitedTalks: [
+    { date: "01/2027", venue: "University of Miami (scheduled)", city: "Coral Gables, FL" },
     { date: "02/2026", venue: "Fox School of Business, Temple University", city: "Philadelphia, PA" },
     { date: "11/2025", venue: "Stevens Institute of Technology", city: "Hoboken, NJ" },
     { date: "06/2025", venue: "Florida International University", city: "Miami, FL" },
