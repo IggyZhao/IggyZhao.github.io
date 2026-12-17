@@ -433,14 +433,18 @@ function Tweaks() {
   );
 }
 
-// Two views: Camel (default) and Espresso. A visitor's choice is remembered on their device.
+// Two views: Espresso (dark, default) and Camel (light). A visitor's choice is remembered
+// on their device under "view" (a new key, so earlier saved "palette" values do not
+// keep anyone on the old light default).
 function ModeToggle() {
-  const read = () => { try { return localStorage.getItem("palette") === "espresso" ? "espresso" : "camel"; } catch (e) { return "camel"; } };
+  const read = () => { try { return localStorage.getItem("view") === "light" ? "camel" : "espresso"; } catch (e) { return "espresso"; } };
   const [mode, setMode] = useState(read);
+  const first = React.useRef(true);
   React.useEffect(() => {
     if (mode === "espresso") document.documentElement.setAttribute("data-palette", "espresso");
     else document.documentElement.removeAttribute("data-palette");
-    try { localStorage.setItem("palette", mode); } catch (e) {}
+    if (!first.current) { try { localStorage.setItem("view", mode === "camel" ? "light" : "dark"); } catch (e) {} }
+    first.current = false;
     window.dispatchEvent(new Event("palettechange"));
   }, [mode]);
   const next = mode === "espresso" ? "camel" : "espresso";
