@@ -60,6 +60,13 @@ window.CV = {
       figureUrl: "figures/digital-information-asymmetries/",
     },
     {
+      id: "approvalgate",
+      authors: "Zhao, Z., Hertelendy, A., Esmaeilzadeh, P., Laracuente, T., Nishant, R., Jabbari, A., Samuel, B.M., & Lukyanenko, R.",
+      title: "The Approval Gate Is Not the Finish Line: Longitudinal Evidence on AI Governance and Monitoring in US Health Systems",
+      status: "Under Revision · 2nd Round",
+      venue: "International Journal of Medical Informatics",
+    },
+    {
       id: "killtwo",
       authors: "Zhao, Z., Aaltonen, A., & Pang, M.S.",
       title: "Kill Two Birds with One Stone: Using Cross-Platform Software Development Kits for Digital Innovations",
