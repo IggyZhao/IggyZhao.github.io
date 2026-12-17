@@ -388,7 +388,10 @@ window.CV = {
       { name: "Industrial Management & Data Systems", count: 4 },
       // <<< cvsync:journalReviewer:end >>>
     ],
-    journalTotal: 90,
+    // Review counts as tallied Dec 2026: invitations, pending and completed reviews together,
+    // so these are review requests, not completed reports.
+    // Conference count includes ECIS 2026 (1) and WI 2026 (2).
+    journalTotal: 103,
     // Ordered by prestige; per-venue counts retained but no longer displayed.
     conferenceReviewer: [
       // <<< cvsync:conferenceReviewer:start >>>
@@ -409,7 +412,8 @@ window.CV = {
       { name: "DIGI+ Postdoctoral Fellowship", count: 3 },
       // <<< cvsync:conferenceReviewer:end >>>
     ],
-    conferenceTotal: 85,
+    conferenceTotal: 81,
+    reviewCountNote: "Counts include invitations and reviews in progress, not only completed reports (December 2026).",
     communityIS: [
       // <<< cvsync:communityIS:start >>>
       "Mentor, AOM CTO Division Career Mentorship Program",

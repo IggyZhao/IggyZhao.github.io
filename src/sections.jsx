@@ -247,10 +247,11 @@ function Service() {
       {/* Summary strip — clean stats at the top */}
       <div className="service-stats reveal">
         <div className="ss"><div className="n">{s.committee.length}</div><div className="l">Committee &amp; editorial roles</div></div>
-        <div className="ss"><div className="n">{s.journalTotal}</div><div className="l">Journal reviews</div></div>
-        <div className="ss"><div className="n">{s.conferenceTotal}</div><div className="l">Conference reviews</div></div>
-        <div className="ss"><div className="n">{total}</div><div className="l">Total reports</div></div>
+        <div className="ss"><div className="n">{s.journalTotal}</div><div className="l">Journal review requests</div></div>
+        <div className="ss"><div className="n">{s.conferenceTotal}</div><div className="l">Conference review requests</div></div>
+        <div className="ss"><div className="n">{total}</div><div className="l">Total review requests</div></div>
       </div>
+      {s.reviewCountNote && <p className="ss-note reveal" style={{marginTop:12,fontSize:14,color:"var(--muted)"}}>{s.reviewCountNote}</p>}
 
       {/* Committee & editorial — top-of-section, wide */}
       <div className="service-section reveal">
@@ -267,14 +268,14 @@ function Service() {
         <div>
           <div className="ss-label">
             <span>Journal reviewer</span>
-            <span className="ss-count">{s.journalTotal} reports</span>
+            <span className="ss-count">{s.journalTotal} requests</span>
           </div>
           <ReviewerList items={s.journalReviewer}/>
         </div>
         <div>
           <div className="ss-label">
             <span>Conference reviewer</span>
-            <span className="ss-count">{s.conferenceTotal} reports</span>
+            <span className="ss-count">{s.conferenceTotal} requests</span>
           </div>
           <ReviewerList items={s.conferenceReviewer}/>
         </div>
