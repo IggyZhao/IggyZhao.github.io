@@ -276,6 +276,7 @@ window.CV = {
   honors: {
     researchHonors: [
       // <<< cvsync:researchHonors:start >>>
+      "SIG AI Dissertation Award, AIS (2026)",
       "Best Paper Runner-up, CIST 2026",
       "Outstanding Reviewer Award, AOM CTO Division (2026)",
       "Outstanding Editor, Information Technology for Development, Awarded by AIS (2026)",
