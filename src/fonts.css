@@ -1,0 +1,10 @@
+/* Inter and Inter Tight (SIL Open Font License), Latin, served from this site
+   so the text does not wait for another server. Weights above 600 stay at 600. */
+@font-face {
+  font-family: "Inter"; font-style: normal; font-weight: 300 600; font-display: swap;
+  src: url("../assets/fonts/inter-latin-wght-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Inter Tight"; font-style: normal; font-weight: 300 600; font-display: swap;
+  src: url("../assets/fonts/inter-tight-latin-wght-normal.woff2") format("woff2");
+}

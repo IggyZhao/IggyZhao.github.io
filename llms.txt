@@ -1,0 +1,168 @@
+# Ziyi (Iggy) Zhao
+
+> Ziyi (Iggy) Zhao is an Assistant Professor at Florida International University who studies how generative and agentic AI reshape human work and judgment in coding, information search, and healthcare decision-making.
+
+Name: Ziyi Zhao, also known as Iggy Zhao. In author lists: Zhao, Z.
+Position: Assistant Professor of Information Systems and Business Analytics, College of Business, Florida International University, Miami, Florida, United States.
+Email: ziyzhao@fiu.edu
+Website: https://iggyzhao.github.io/
+Google Scholar: https://scholar.google.com/citations?user=9xgCneIAAAAJ
+LinkedIn: https://www.linkedin.com/in/iggyzhao/
+Last updated: 2026-12-20
+
+## Research
+
+In Zhao's words: "I open the black box of human-AI collaboration. Through Multimodal Observation of Sequential Activity, I trace how generative and agentic AI reshape human work and judgment across coding, information search, and healthcare decision-making."
+
+- Generative and Agentic AI: Copilots and autonomous agents, as research objects and as tools that change how humans work.
+- AI in the Future of Work: Mixed-methods studies in coding, searching, and healthcare where AI shapes or transforms decision making.
+- AI Index and Methods: New indicators and methods for measuring what AI systems actually do.
+
+## Published
+
+- "Digital Driven Success: The Digitalization Effect on SME Performance". Zhao, Z., Hönigsberg, S., & Mandviwalla, M. Information Technology for Development, 31(4), 1090–1116 (2025). https://doi.org/10.1080/02681102.2025.2453213
+
+## Working papers
+
+- "Decoding Coding Advice: Engagement Modes and Coding Outcomes in Programmer-GenAI Collaboration". Zhao, Z., Cho, K., Aaltonen, A., & Straub, D. Under Review · 3rd Round. Journal: MIS Quarterly.
+- "Search As Me, With Me, For Me: How AI Search Modalities and Behavioral Visibility Shape Knowledge Work?". Zhao, Z., Shan, G., Jung, J., & Wattal, S. Under Revision · 2nd Round. Journal: MIS Quarterly.
+- "The Verification Tax and the Routinization Dividend: How Ambient AI Scribes Reshape Physician Work". Hertelendy, A., Cho, K., Zhao, Z., & Li, J. Under Review. Journal: Information Systems Research.
+- "Theorizing Digital Information Asymmetries: How Firms Build Information-Based Competitive Advantage". Scheepers, R., Zhao, Z., & Straub, D. Under Review. Journal: Journal of the Association for Information Systems.
+- "The Approval Gate Is Not the Finish Line: Longitudinal Evidence on AI Governance and Monitoring in US Health Systems". Zhao, Z., Hertelendy, A., Esmaeilzadeh, P., Laracuente, T., Nishant, R., Jabbari, A., Samuel, B.M., & Lukyanenko, R. Under Revision · 2nd Round. Journal: International Journal of Medical Informatics.
+- "Too Fast to Care? Response Time and Perceived Effort in a Patient-Facing Generative AI Health Agent". Yang, R., Zhao, Z., Cho, K., & Ayabakan, S. In Preparation. Target journal: Journal of the American Medical Informatics Association.
+- "One Tool, One Taste? Design Homogenization in Vibe-coded Websites and What Builders Perceive". Boussioux, L., Zhao, Z., & Cho, K. In Preparation. Target journal: PNAS Nexus. SSRN preprint: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7323058
+
+## Work in progress
+
+- "Making the Invisible Visible: Multimodal Observation of Sequential Activity with Intelligent Coding (MOSAIC)". Zhao, Z., Cho, K., Aaltonen, A., & Straub, D. Drafting. Target journal: MIS Quarterly. Interactive demo: https://making-the-screen-computable.vercel.app
+- "Kill Two Birds with One Stone: Using Cross-Platform Software Development Kits for Digital Innovations". Zhao, Z., Aaltonen, A., & Pang, M.S. Drafting. Target journal: MIS Quarterly.
+- "Priming Firms for Effective AI Use: Automating, Informating, and Autonomating and the Productivity Paradox 2.0". Straub, D., Mandviwalla, M., & Zhao, Z. Drafting. Target journal: Journal of Management Information Systems.
+- "Where Should the Person Look? Delegated Work as a Workflow, Priced but Not Governed". Boussioux, L., Zhao, Z., & Cho, K. Drafting. Target journal: Management Science.
+- "The Human-AI Division of Labor in Reusable Workflows". Boussioux, L., Cho, K., Poulidis, S., & Zhao, Z. (alphabetical order). Drafting. Target journal: Nature Human Behaviour.
+
+## Teaching
+
+- ISM 6136 Business Analytics Applications, Florida International University, MBA or Professional MBA. Instructor of Record & Course Designer. Spring 2026, Fall 2026. Course website: https://business-analytics-applications.vercel.app
+- ISM 4421 Artificial Intelligence for Business, Florida International University, Undergraduate. Instructor of Record & Course Designer. Spring 2026, Fall 2026. Course website: https://genai-business-studio.vercel.app
+- MIS 0855 Data Science, Temple University, Undergraduate. Instructor of Record (Fall 2024); Teaching Assistant (Fall 2023, Spring 2024). Fall 2024.
+- OPIM 5604 Predictive Modeling, University of Connecticut, Graduate. Teaching Assistant (Spring 2020, Fall 2020, Spring 2021). 2020–2021.
+- OPIM 5603 Statistics in Business Analytics, University of Connecticut, Graduate. Teaching Assistant (Spring 2020, Fall 2020, Spring 2021). 2020–2021.
+
+## Education
+
+- PhD in Management Information Systems, Temple University, Philadelphia, PA (2021 to 2025)
+- MS in Business Analytics and Project Management, University of Connecticut, Hartford, CT (2019 to 2021)
+- BS in International Business Economics, University of Nottingham, UK and China (2015 to 2019)
+
+## Research honors
+
+- SIG AI Dissertation Award, AIS (2026)
+- Best Paper Runner-up, CIST 2026
+- Outstanding Reviewer Award, AOM CTO Division (2026)
+- Outstanding Editor, Information Technology for Development, Awarded by AIS (2026)
+- Junior Faculty Consortium Fellow, AOM CTO Division (2026)
+- AIS Distinguished Member (2026)
+- Best ERF Paper Award, AMCIS (2025)
+- MIS Quarterly Author Development Workshop Selected Attendee (2024)
+- MIS Quarterly Reviewer Development Workshop Selected Attendee (2024, 2025)
+- Doctoral Consortium Fellow, AMCIS (2025)
+- Doctoral Consortium Fellow, AOM CTO Division (2024, 2025)
+- Doctoral Consortium Fellow, BU Platform Strategy Research Symposium (2024)
+- Doctoral Consortium Fellow, European Digital Platform Research Network (2024)
+- Top 25% ERF Paper, AMCIS (2023)
+
+## Research grants
+
+- Google Vertex AI Agent Builder (2026), $1,000
+- Google Cloud Research Credits (2026), $5,000
+- Google Career Launchpad Program (2026), $5,000
+- AIS Entrepreneurial Innovation Fellowship, Kauffman Foundation (2025), $6,500
+- Advanced Practices Council of Society for Information Management (2025), $5,000
+- Syntheticusers.com Research Grant (2024), $6,000
+- NSF Travel Funding, Grant #2328 (2024), $1,024
+
+## Committee and editorial roles
+
+- Associate Editor, International Conference on Information Systems (ICIS 2027)
+- Associate Editor, European Conference on Information Systems (ECIS 2027)
+- Associate Editor, From Generative AI to Agentic IS, WI 2026
+- Session Chair, AI/ML In Decision Making, DSI Annual Conference 2026
+- Program Committee, Annual Workshop on Information Technologies and Systems 2026
+- Committee Member, INFORMS Workshop on Data Science 2026
+- Symposium Organizer, Academy of Management Annual Meeting 2025
+- Editorial Review Board, Information Technology for Development (since 2025)
+- Committee Member, INFORMS Workshop on Data Science 2025
+- Committee Member, International Conference on Computational Social Science 2024
+- Committee Member, KrAIS Summer Workshop 2023
+
+## Journal reviewer
+
+MIS Quarterly; Information Systems Research; Journal of the Association for Information Systems; Production and Operations Management; Decision Sciences; Information Systems Journal; ACM Transactions on Management Information Systems; Internet Research; Electronic Markets; Journal of Business Research; Information Technology for Development; Industrial Management & Data Systems
+
+## Invited talks
+
+- University of Miami (scheduled), Coral Gables, FL (01/2027)
+- Fox School of Business, Temple University, Philadelphia, PA (02/2026)
+- Stevens Institute of Technology, Hoboken, NJ (11/2025)
+- Florida International University, Miami, FL (06/2025)
+- MIS Distinguished Speaker Series, Temple University, Philadelphia, PA (03/2025)
+- Advanced Practices Council, Society for Information Management, Atlanta, GA (02/2025)
+- Interactive AI Fair, Temple University, Philadelphia, PA (02/2025)
+- MIS Doctoral Seminar, University of Wisconsin-Madison, Virtual (01/2025)
+- IBIT Advisory Board Meeting, Temple University, Philadelphia, PA (11/2024)
+- DBA Research Colloquium, Temple University, Philadelphia, PA (10/2024)
+- 2nd Philadelphia Operations and Technology Day, Lehigh University, Bethlehem, PA (09/2024)
+- Fox School of Business AI/ML Workshop, Temple University, Philadelphia, PA (02/2024)
+
+## Conference and workshop talks
+
+- 2027-02: "The Verification Tax and the Routinization Dividend: How Ambient AI Scribes Reshape Physician Work". Hertelendy, Cho, Zhao, Li. 2nd Workshop on Responsible Tech (WORTH 2027), Tucson, AZ
+- 2026-12: "The Verification Tax and the Routinization Dividend: How Ambient AI Scribes Reshape Physician Work". Hertelendy, Cho, Zhao, Li. Workshop on Information Systems and Economics (WISE 2026), Lisbon, Portugal
+- undefined: "The Anatomy of a Skill: Triple-Interface Design and the Structural Determinants of Agentic-Artifact Adoption". Boussioux, Zhao, Cho. International Conference on Information Systems (ICIS 2026), Lisbon, Portugal
+- 2026-12: "The Verification Tax and the Routinization Dividend: How Ambient AI Scribes Reshape Physician Work". Hertelendy, Cho, Zhao, Li. Stanford AI+HEALTH Conference (AI+HEALTH 2026), Stanford, CA (virtual)
+- 2026-11: "The Verification Tax and the Routinization Dividend: How Ambient AI Scribes Reshape Physician Work". Hertelendy, Cho, Zhao, Li. Decision Sciences Institute Annual Meeting (DSI 2026), San Francisco, CA
+- 2026-11: "Making the Invisible Visible: Computational Process Tracing of Human-GenAI Collaboration". Zhao, Cho, Aaltonen, Straub. Decision Sciences Institute Annual Meeting (DSI 2026), San Francisco, CA
+- 2026-11: "One Tool, One Taste? How Vibe Coding Trades Collective Diversity for Individual Creativity". Boussioux, Zhao, Cho. Decision Sciences Institute Annual Meeting (DSI 2026), San Francisco, CA
+- 2026-11: "The Verification Tax and the Routinization Dividend: How Ambient AI Scribes Reshape Physician Work". Hertelendy, Cho, Zhao, Li. INFORMS Annual Meeting 2026, San Francisco, CA
+- 2026-11: "One Tool, One Taste? How Vibe Coding Trades Collective Diversity for Individual Creativity". Boussioux, Zhao, Cho. INFORMS Annual Meeting 2026, San Francisco, CA
+- 2026-11: "Timing Matters: AI Response Time in Healthcare Decision-Making". Yang, Zhao, Cho, Ayabakan. INFORMS Annual Meeting 2026, San Francisco, CA
+- 2026-11: "The Anatomy of a Skill: Triple-Interface Design and the Structural Determinants of Agentic-Artifact Adoption". Boussioux, Zhao, Cho. INFORMS Annual Meeting 2026, San Francisco, CA
+- 2026-10: "The Anatomy of a Skill: Triple-Interface Design and the Structural Determinants of Agentic-Artifact Adoption". Boussioux, Zhao, Cho. Conference on Information Systems and Technology (CIST 2026), San Francisco, CA
+- 2026-10: "The Verification Tax and the Routinization Dividend: How Ambient AI Scribes Reshape Physician Work". Hertelendy, Cho, Zhao, Li. Conference on Information Systems and Technology (CIST 2026), San Francisco, CA
+- 2026-10: "The Verification Tax and the Routinization Dividend: How Ambient AI Scribes Reshape Physician Work". Hertelendy, Cho, Zhao, Li. 2nd Annual FIU Population Health Initiative Conference, Miami, FL
+- 2026-10: "Making the Invisible Visible: Computational Process Tracing of Human-GenAI Collaboration". Zhao, Cho, Aaltonen, Straub. Conference on Generative AI in Research Methods, Atlanta, GA
+- undefined: "The Anatomy of a Skill: Triple-Interface Design and the Structural Determinants of Agentic-Artifact Adoption". Boussioux, Zhao, Cho. Statistical Challenges in eCommerce Research (SCECR 2026), Tokyo, Japan
+- 2026-07: "One Tool, One Taste? How Vibe Coding Trades Collective Diversity for Individual Creativity". Boussioux, Zhao, Cho. Open and User Innovation Conference (OUI 2026), Boston, MA
+- undefined: "One Tool, One Taste? How Vibe Coding Trades Collective Diversity for Individual Creativity". Boussioux, Zhao, Cho. Academy of Management Annual Meeting (AOM 2026), Philadelphia, PA
+- undefined: "One Tool, One Taste? How Vibe Coding Trades Collective Diversity for Individual Creativity". Boussioux, Zhao, Cho. Wharton AI and the Future of Work Conference, Philadelphia, PA
+- undefined: "The Anatomy of a Skill: Triple-Interface Design and the Structural Determinants of Agentic-Artifact Adoption". Boussioux, Zhao, Cho. Wharton AI and the Future of Work Conference, Philadelphia, PA
+- undefined: "How Response Time Shapes Patient Decision-Making Using Generative AI–Based Health Agent". Yang, Zhao, Cho, Ayabakan. Conference on Health IT and Analytics (CHITA), Washington, D.C.
+- undefined: "How Knowledge Workers Create and Evaluate Solutions Coming from Generative Artificial Intelligence". Zhao, Cho, Aaltonen, Straub. Workshop “Theorizing Data and AI”, London, UK
+- undefined: "Timing Matters: AI Response Time in Healthcare Decision-Making — TREO Talk". Yang, Zhao, Cho, Ayabakan. International Conference on Information Systems (ICIS 2025), Nashville, TN
+- undefined: "Charting the Unseen: Uncovering the Dynamic Processes Underlying Human-GenAI Interaction in Complex Problem Solving". Zhao, Cho, Aaltonen, Straub. INFORMS Annual Meeting 2025, Atlanta, GA
+- undefined: "Making the Invisible Visible: Computational Process Tracing of Human-GenAI Collaboration". Zhao, Cho, Aaltonen, Straub. INFORMS Workshop on Data Science, Atlanta, GA
+- undefined: "Making the Invisible Visible: Dynamic Process Tracing of GenAI Collaboration". Zhao, Cho, Aaltonen, Straub. AI and Collaborative Innovation Workshop, NYU, New York, NY
+- undefined: "Shortcuts or Blind Spots? The Impact of Search Generative Experience (SGE) on Information-Searching". Zhao, Shan, Wattal. Americas Conference on Information Systems (AMCIS 2025), Montréal, Canada
+- undefined: "Kill Two Birds with One Stone: Using Cross-Platform Software Development Kits for Digital Innovations". Zhao, Aaltonen. Academy of Management Annual Meeting (AOM 2025), Copenhagen, Denmark
+- undefined: "Information-Based Competitiveness in the Digital Era: A Theory of Digital Information Asymmetries". Scheepers, Zhao, Straub. Academy of Management Annual Meeting (AOM 2025), Copenhagen, Denmark
+- undefined: "From Scientific Management to AI: Predicting Opportunity and Measuring Results in the Next Wave of Automation". Mandviwalla, Straub, Zhao. Academy of Management Annual Meeting (AOM 2025), Copenhagen, Denmark
+- undefined: "Revolutionizing Workplace Problem-Solving: Collaboration with Out-of-the-Box AI Solutions". Zhao, Cho, Aaltonen, Straub. Wharton AI and the Future of Work Conference, Philadelphia, PA
+- undefined: "Put Your Money Where Your Mouth Is: Financial Stakes and Cognitive Biases on Decentralized Prediction Markets". Zhao. Fintech and Financial Institutions Research Conference, Philadelphia, PA
+- undefined: "Screen Tracking of Research Engagement (STORE) in the Era of Generative AI". Zhao, Cho, Aaltonen, Straub. International Conference on Information Systems (ICIS 2024) — SIG SVC, Bangkok, Thailand
+- undefined: "Kill Two Birds with One Stone: Leveraging Multihoming Boundary Resources for Mobile App Development". Zhao, Aaltonen. International Conference on Information Systems (ICIS 2024) — SIG DITE PDW, Bangkok, Thailand
+- undefined: "Generative AI Transparency and Predictability: A case study at Scholastic Inc.". Baumann, Wang, Chacko, Zhao, Mandviwalla, Sankaran. International Conference on Information Systems (ICIS 2024) — SIG SVC, Bangkok, Thailand
+- undefined: "Decoding Coding Advice: Generative AI is Thinking Outside The Box in Problem-Solving". Zhao, Cho, Aaltonen, Straub. INFORMS Annual Meeting 2024, Seattle, WA
+- undefined: "Decoding Coding Advice: How Credible Are Programming Solutions Produced by Generative AI?". Zhao, Cho, Aaltonen, Straub. Academy of Management Annual Meeting (AOM 2024), Chicago, IL
+- undefined: "Kill Two Birds with One Stone: Leveraging Multihoming Boundary Resources for Mobile App Development". Zhao, Aaltonen. Platform Strategy Research Symposium (PlatStrat 2024), Boston, MA
+- undefined: "Decoding Coding Advice: Generative AI is Thinking Outside-the-box in Programming Problem-Solving". Zhao, Cho, Aaltonen, Straub. International Conference on Computational Social Science (IC2S2 2024), Philadelphia, PA
+- undefined: "Kill Two Birds with One Stone: Using Multihoming Boundary Resources in App Development". Zhao, Aaltonen. European Digital Platform Research Network Summit (EU-DPRN 2024), London, UK
+- undefined: "I’ve Got Your Daughter: Generative AI Boosts Deepfake-enhanced Cybercrime". Zhao. CHI 2024 — Generative AI in UGC Workshop, Honolulu, HI
+- undefined: "Mastering Efficiency: Leveraging Multihoming Boundary Resources For Mobile App Development". Zhao, Aaltonen. International Conference on Information Systems (ICIS 2023), Hyderabad, India
+- undefined: "What If It Came From ChatGPT? The Moderating Role of Expertise in Programming Solution Adoption". Zhao, Cho, Aaltonen. KrAIS Summer Workshop 2023, Seoul, Korea
+- undefined: "Kill Two Birds With One Stone: Using Multihoming Boundary Resources in App Development". Zhao, Aaltonen. Americas Conference on Information Systems (AMCIS 2023), Panama City, Panama
+- undefined: "Decoding Coding Advice: Examining the Adoption and Perceived Quality of AI vs Human-Generated Recommendations". Zhao, Cho, Aaltonen. Statistical Challenges in Electronic Commerce Research (SCECR 2023), Bogotá, Colombia
+- undefined: "Kill Two Birds with One Stone: Using Multihoming Boundary Resources in App Development". Zhao, Aaltonen. Statistical Challenges in Electronic Commerce Research (SCECR 2023), Bogotá, Colombia
+- undefined: "Humans vs AI: The Impact of Source Credibility and Recommendation Quality on the Adoption of Programming Solutions". Zhao, Cho, Aaltonen. MOM Harvard — Technological Adoption & Human-Algorithm Interaction Workshop, Boston, MA
+- undefined: "Humans vs AI: The Impact of Source Credibility and Recommendation Quality on the Adoption of Programming Solutions". Zhao, Cho, Aaltonen. LUISS — AI and emerging technologies: Beyond the hype, Rome, Italy
+- undefined: "SME Digitization: How Do Micro, Small, And Medium-Sized Firms Digitize?". Zhao, Havakhor, Mandviwalla. Americas Conference on Information Systems (AMCIS 2022), Minneapolis, MN
+- undefined: "Can Digital Permeation Explain Forward-Looking Value In Public Firms?". Zhao, Havakhor, Schuff, Thatcher, Mandviwalla, Bhise. Statistical Challenges in Electronic Commerce Research (SCECR 2022), Madrid, Spain

@@ -224,7 +224,9 @@ footer { font-family: var(--sans); font-size: 13px; letter-spacing: 0; text-tran
 @media (max-width: 760px) {
   .topbar-formal .tb-nav { display: none; }
   section.block { padding: 80px 20px; }
-  .map-section .section-head { padding: 0 20px; }
+  .map-section .section-head, .appearances { padding: 0 20px; }
+  .map-layout { margin-left: 20px; margin-right: 20px; }
+  .topbar.topbar-formal { padding: 14px 20px; }
   .hero.hero-formal { padding: 100px 20px 64px; }
   .pillars { grid-template-columns: 1fr; }
   .pillar { border-right: 0; margin-right: 0; border-bottom: 1px solid var(--line); padding-bottom: 24px; }
@@ -244,4 +246,6 @@ footer { font-family: var(--sans); font-size: 13px; letter-spacing: 0; text-tran
 .hi-col { display: flex; flex-direction: column; gap: 44px; }
 .honors-inst .honor-block { margin: 0; }
 .service-stats { border-top: 0; }
+/* the count note belongs to the numbers: same strip, above the rule */
+.service-stats .ss-note { grid-column: 1 / -1; margin: 0; padding: 0 0 24px; font-size: 15px; line-height: 1.5; color: var(--muted); }
 .pub-more { margin-top: auto; }

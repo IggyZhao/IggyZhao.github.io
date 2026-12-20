@@ -27,7 +27,7 @@ function About() {
         <div className="pillar">
           <div className="pillar-num">02</div>
           <div className="pillar-head">AI in the Future of Work</div>
-          <div className="pillar-body">Mixed method studies in <em>coding</em>, <em>searching</em>, and <em>healthcare</em> where AI shapes or transforms decision making.</div>
+          <div className="pillar-body">Mixed-methods studies in <em>coding</em>, <em>searching</em>, and <em>healthcare</em> where AI shapes or transforms decision making.</div>
         </div>
         <div className="pillar">
           <div className="pillar-num">03</div>
@@ -87,7 +87,7 @@ function Teaching() {
 
       <div className="teach-intro reveal">
         <p className="teach-philosophy">
-          I use a <strong>Minimal Variable Product</strong> (MVP) strategy in class to boost curiosity,
+          I use a <strong>Minimum Viable Product</strong> (MVP) strategy in class to boost curiosity,
           confidence, and the ability to ask meaningful questions, so students can become the
           <strong> Most Valuable Player</strong> (MVP) at work.
         </p>
@@ -250,8 +250,8 @@ function Service() {
         <div className="ss"><div className="n">{s.journalTotal}</div><div className="l">Journal review requests</div></div>
         <div className="ss"><div className="n">{s.conferenceTotal}</div><div className="l">Conference review requests</div></div>
         <div className="ss"><div className="n">{total}</div><div className="l">Total review requests</div></div>
+        {s.reviewCountNote && <p className="ss-note">{s.reviewCountNote}</p>}
       </div>
-      {s.reviewCountNote && <p className="ss-note reveal" style={{marginTop:12,fontSize:14,color:"var(--muted)"}}>{s.reviewCountNote}</p>}
 
       {/* Committee & editorial — top-of-section, wide */}
       <div className="service-section reveal">
@@ -333,24 +333,21 @@ function Contact() {
 
 /* Topbar + Reveal + Tweaks */
 function Topbar() {
-  const [sec, setSec] = useState("Top");
+  // Clear over the opening photo; solid as soon as the first page reaches the bar,
+  // so nothing on the page ever runs through the menu.
+  const [solid, setSolid] = useState(false);
   React.useEffect(() => {
-    const names = { about:"Research", research:"Papers", map:"Map", education:"Education", teaching:"Teaching", talks:"Talks", honors:"Honors", service:"Service", contact:"Contact" };
     const onScroll = () => {
-      const y = window.scrollY + 200;
-      let cur = "Top";
-      Object.keys(names).forEach(id => {
-        const el = document.getElementById(id);
-        if (el && el.offsetTop <= y) cur = names[id];
-      });
-      setSec(cur);
+      const first = document.getElementById("about");
+      setSolid(!!first && first.getBoundingClientRect().top < 64);
     };
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
+    window.addEventListener("resize", onScroll);
+    return () => { window.removeEventListener("scroll", onScroll); window.removeEventListener("resize", onScroll); };
   }, []);
   return (
-    <div className="topbar topbar-formal">
+    <div className={`topbar topbar-formal ${solid ? "solid" : ""}`}>
       <a className="mark" href="#top">Ziyi (Iggy) Zhao</a>
       <nav className="tb-nav">
         <a href="#about">Research</a>
@@ -437,19 +434,22 @@ function Tweaks() {
 // on their device under "view" (a new key, so earlier saved "palette" values do not
 // keep anyone on the old light default).
 function ModeToggle() {
-  const read = () => { try { return localStorage.getItem("view") === "light" ? "camel" : "espresso"; } catch (e) { return "espresso"; } };
-  const [mode, setMode] = useState(read);
-  const first = React.useRef(true);
+  // The page is pre-built in the dark view; the inline script in <head> has already
+  // applied a saved choice, so after mounting only the button label has to catch up.
+  const [mode, setMode] = useState("espresso");
   React.useEffect(() => {
-    if (mode === "espresso") document.documentElement.setAttribute("data-palette", "espresso");
+    if (!document.documentElement.hasAttribute("data-palette")) setMode("camel");
+  }, []);
+  const choose = (m) => {
+    if (m === "espresso") document.documentElement.setAttribute("data-palette", "espresso");
     else document.documentElement.removeAttribute("data-palette");
-    if (!first.current) { try { localStorage.setItem("view", mode === "camel" ? "light" : "dark"); } catch (e) {} }
-    first.current = false;
+    try { localStorage.setItem("view", m === "camel" ? "light" : "dark"); } catch (e) {}
+    setMode(m);
     window.dispatchEvent(new Event("palettechange"));
-  }, [mode]);
+  };
   const next = mode === "espresso" ? "camel" : "espresso";
   return (
-    <button type="button" className="tb-mode" onClick={() => setMode(next)}
+    <button type="button" className="tb-mode" onClick={() => choose(next)}
             aria-label={mode === "espresso" ? "Switch to the light view" : "Switch to the dark view"}>
       {mode === "espresso" ? "Light" : "Dark"}
     </button>

@@ -1,0 +1,13 @@
+{
+  "name": "iggyzhao-site",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node build/build.mjs" },
+  "devDependencies": {
+    "@fontsource-variable/inter": "5.2.8",
+    "@fontsource-variable/inter-tight": "5.2.7",
+    "esbuild": "0.25.12",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  }
+}

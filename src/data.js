@@ -69,8 +69,8 @@ window.CV = {
     {
       id: "timing",
       authors: "Yang, R., Zhao, Z., Cho, K., & Ayabakan, S.",
-      title: "Timing Matters: AI Response Time in Healthcare Decision-Making",
-      status: "Preparation to Submission",
+      title: "Too Fast to Care? Response Time and Perceived Effort in a Patient-Facing Generative AI Health Agent",
+      status: "In Preparation",
       venue: "Journal of the American Medical Informatics Association",
       presented: ["ICIS 2025", "CHITA 2026", "INFORMS 2026"],
     },
@@ -78,7 +78,7 @@ window.CV = {
       id: "vibecoding",
       authors: "Boussioux, L., Zhao, Z., & Cho, K.",
       title: "One Tool, One Taste? Design Homogenization in Vibe-coded Websites and What Builders Perceive",
-      status: "Preparation to Submission",
+      status: "In Preparation",
       venue: "PNAS Nexus",
       presented: ["Wharton AI and the Future of Work 2026", "AOM 2026", "OUI 2026", "INFORMS 2026", "DSI 2026"],
       link: {"label": "SSRN preprint", "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7323058"},
@@ -140,6 +140,7 @@ window.CV = {
       year: "2025",
       title: "Digital Driven Success: The Digitalization Effect on SME Performance",
       venue: "Information Technology for Development, 31(4), 1090–1116",
+      doi: "10.1080/02681102.2025.2453213",
     },
   ],
 
@@ -220,7 +221,7 @@ window.CV = {
     { school: "University of Nottingham", loc: "UK and China", degree: "BS in International Business Economics", years: "2015–2019" },
   ],
 
-  teachingPhilosophy: 'I use a Minimal Variable Product (MVP) strategy in class to boost curiosity, confidence, and the ability to ask meaningful questions, so students can become the Most Valuable Player (MVP) at work.',
+  teachingPhilosophy: 'I use a Minimum Viable Product (MVP) strategy in class to boost curiosity, confidence, and the ability to ask meaningful questions, so students can become the Most Valuable Player (MVP) at work.',
 
   courses: [
     {
@@ -251,7 +252,7 @@ window.CV = {
       role: "Instructor of Record (Fall 2024); Teaching Assistant (Fall 2023, Spring 2024)",
       rating: "4.9 / 5.0",
       term: "Fall 2024",
-      description: "This GenEd undergraduate course covers Big Data Analytics, Visualisation, the Fundamentals of Hadoop and MapReduce, Machine Learning, and Generative AI. The class intensively uses Tableau, for which I am a Tableau Desktop Specialist, awarded by Tableau in 2020.",
+      description: "This GenEd undergraduate course covers Big Data Analytics, Visualization, the Fundamentals of Hadoop and MapReduce, Machine Learning, and Generative AI. The class intensively uses Tableau, for which I am a Tableau Desktop Specialist, awarded by Tableau in 2020.",
     },
     {
       code: "OPIM 5604",

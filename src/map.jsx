@@ -18,13 +18,14 @@ function MapSection() {
   const W = 2000, H = 1000;
 
   // Desktop = show 3D globe; mobile/tablet = keep flat SVG map.
-  const [isDesktop, setIsDesktop] = useState(
-    typeof window !== "undefined" && window.matchMedia &&
-    window.matchMedia("(min-width: 900px)").matches
-  );
+  // Starts false so the first render matches the pre-built page; set after mounting.
+  const [isDesktop, setIsDesktop] = useState(false);
+  const [mounted, setMounted] = useState(false);
   useEffect(() => {
+    setMounted(true);
     if (!window.matchMedia) return;
     const mq = window.matchMedia("(min-width: 900px)");
+    setIsDesktop(mq.matches);
     const handler = (e) => setIsDesktop(e.matches);
     mq.addEventListener ? mq.addEventListener("change", handler) : mq.addListener(handler);
     return () => {
@@ -32,27 +33,42 @@ function MapSection() {
     };
   }, []);
 
-  // Lazy-load globe.gl only on desktop.
-  const [globeReady, setGlobeReady] = useState(typeof window !== "undefined" && !!window.Globe);
+  // The globe library is heavy: desktop only, and only when the visitor is about
+  // two screens away from this section.
+  const sectionRef = useRef(null);
+  const [near, setNear] = useState(false);
+  useEffect(() => {
+    const el = sectionRef.current;
+    if (!el || !window.IntersectionObserver) { setNear(true); return; }
+    const io = new IntersectionObserver((es) => {
+      if (es.some(e => e.isIntersecting)) { setNear(true); io.disconnect(); }
+    }, { rootMargin: "1800px 0px" });
+    io.observe(el);
+    return () => io.disconnect();
+  }, []);
+
+  const [globeReady, setGlobeReady] = useState(false);
   const [globeFailed, setGlobeFailed] = useState(false);
   useEffect(() => {
-    if (!isDesktop || globeReady) return;
+    if (!isDesktop || !near || globeReady) return;
     if (window.Globe) { setGlobeReady(true); return; }
     if (!document.getElementById("globe-gl-script")) {
       const s = document.createElement("script");
       s.id = "globe-gl-script";
       s.src = "https://unpkg.com/globe.gl@2.46.1"; // pinned: 2.46.2 (2026-08-22) renders a blank globe
       s.async = true;
+      s.onerror = () => setGlobeFailed(true); // blocked or offline: fall back to the flat map
       document.head.appendChild(s);
     }
     const iv = setInterval(() => {
       if (window.Globe) { setGlobeReady(true); clearInterval(iv); }
     }, 150);
-    const to = setTimeout(() => clearInterval(iv), 12000);
+    const to = setTimeout(() => { clearInterval(iv); if (!window.Globe) setGlobeFailed(true); }, 12000);
     return () => { clearInterval(iv); clearTimeout(to); };
-  }, [isDesktop, globeReady]);
+  }, [isDesktop, near, globeReady]);
 
   useEffect(() => {
+    if (!near || isDesktop && !globeFailed) return; // flat map: phones, and desktops without WebGL
     fetch("assets/dotted-world.svg").then(r => r.text()).then(raw => {
       // Crop polar areas and inflate dot radius + add the paper-cut filter defs.
       let svg = raw
@@ -66,7 +82,7 @@ function MapSection() {
         `);
       setMapSvg(svg);
     }).catch(() => {});
-  }, []);
+  }, [near, isDesktop, globeFailed]);
 
   const appearances = useMemo(() => {
     const conf = window.CV.presentations.map(p => ({
@@ -117,7 +133,6 @@ function MapSection() {
   // Do NOT auto-select on load — panel is hidden until user clicks a dot.
 
   const activeCity = cities.find(c => c.city === active);
-  const filtered = appearances.filter(a => a.kind === filter);
 
   // For conferences, group by venue+month+city so repeat talks at the same event collapse into one row
   const conferenceGroups = useMemo(() => {
@@ -137,15 +152,15 @@ function MapSection() {
   const invitedRows = useMemo(() => appearances.filter(a => a.kind === "invited"), [appearances]);
 
   return (
-    <section className="map-section" id="map">
+    <section className="map-section" id="map" ref={sectionRef}>
       <div className="section-head reveal">
         <div className="section-num">(03) — Appearances</div>
-        <h2 className="section-title">Where the work has travelled</h2>
+        <h2 className="section-title">Talks</h2>
       </div>
 
-      <div className={`map-layout reveal ${isDesktop && globeReady && !globeFailed ? "has-globe" : ""}`}>
-        <div className={`map-wrap ${isDesktop && globeReady && !globeFailed ? "has-globe" : ""}`}>
-          {isDesktop && globeReady && !globeFailed ? (
+      <div className={`map-layout reveal ${isDesktop && !globeFailed ? "has-globe" : ""}`}>
+        <div className={`map-wrap ${isDesktop && !globeFailed ? "has-globe" : ""}`}>
+          {!mounted || (isDesktop && !globeFailed && !globeReady) ? null : isDesktop && !globeFailed ? (
             <GlobeView cities={cities} active={active} onSelect={setActive} onFail={() => setGlobeFailed(true)} />
           ) : (<>
           <div className="map-bg" dangerouslySetInnerHTML={{__html: mapSvg}}/>
@@ -267,9 +282,10 @@ function MapSection() {
           </div>
         </div>
 
-        <ol className="app-list">
-          {filter === "conference"
-            ? conferenceGroups.map((g, i) => {
+        {/* Both lists are always in the page (search and AI readers see every talk);
+            the tab only decides which one is shown. */}
+        <ol className="app-list" hidden={filter !== "conference"}>
+          {conferenceGroups.map((g, i) => {
                 const isOpen = openRows.has(`conf-${i}`);
                 const count = g.talks.length;
                 return (
@@ -298,8 +314,10 @@ function MapSection() {
                     <div className="app-expand">+</div>
                   </li>
                 );
-              })
-            : invitedRows.map((a, i) => {
+              })}
+        </ol>
+        <ol className="app-list" hidden={filter !== "invited"}>
+          {invitedRows.map((a, i) => {
                 const hasDetail = !!(a.title || a.authors);
                 const isOpen = openRows.has(`inv-${i}`);
                 return (

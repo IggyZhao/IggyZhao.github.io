@@ -25,10 +25,15 @@
 html, body { background: var(--paper); }
 section.block, .map-section, .contact, footer { background: var(--paper); }
 
-/* ---------- Top bar: floats over the dark hero, inverts over the page ---------- */
-.topbar.topbar-formal { background: transparent; backdrop-filter: none; border: 0; color: #fff; mix-blend-mode: difference; }
+/* ---------- Top bar: clear over the opening photo, solid over the page ---------- */
+.topbar.topbar-formal {
+  background: transparent; backdrop-filter: none; mix-blend-mode: normal;
+  border: 0; border-bottom: 1px solid transparent; color: #F3EBE0;
+  transition: background-color .25s ease, color .25s ease, border-color .25s ease;
+}
+.topbar.topbar-formal.solid { background: var(--paper); color: var(--ink); border-bottom-color: var(--line); }
 .topbar-formal .mark { font-family: var(--grot); font-weight: 600; font-size: 17px; letter-spacing: -0.01em; }
-.topbar-formal .tb-nav a { color: #fff; font-weight: 500; }
+.topbar-formal .tb-nav a, .topbar-formal .tb-nav a:hover { color: inherit; font-weight: 500; }
 
 /* ---------- Hero ---------- */
 .hero.hero-swiss {

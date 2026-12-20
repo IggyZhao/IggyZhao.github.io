@@ -773,7 +773,7 @@ section.block { padding: 140px 32px; border-top: 1px solid var(--line); position
 /* Map + detail panel (overlay on click) */
 .map-layout {
   position: relative;
-  margin: 0 32px 60px;
+  margin: 0 var(--gut) 60px;
   border: 1px solid var(--line);
   background: var(--paper);
   overflow: hidden;
@@ -949,8 +949,8 @@ section.block { padding: 140px 32px; border-top: 1px solid var(--line); position
 }
 .md-header { margin-bottom: 24px; padding-bottom: 18px; border-bottom: 1px solid var(--line); }
 .md-eyebrow {
-  font-family: var(--mono); font-size: 10px; letter-spacing: .18em;
-  text-transform: uppercase; color: var(--amber);
+  font-family: var(--mono); font-size: 14px; letter-spacing: 0;
+  color: var(--amber);
   margin-bottom: 8px;
 }
 .md-city {
@@ -968,14 +968,13 @@ section.block { padding: 140px 32px; border-top: 1px solid var(--line); position
   margin-bottom: 6px;
 }
 .md-kind {
-  font-family: var(--mono); font-size: 9px; letter-spacing: .16em;
-  text-transform: uppercase;
+  font-family: var(--mono); font-size: 13px; letter-spacing: 0;
   padding: 3px 8px; border: 1px solid var(--line); color: var(--ink);
   background: var(--paper-2);
 }
 .md-item.invited .md-kind { background: var(--amber); color: #fff; border-color: var(--amber); }
 .md-date {
-  font-family: var(--mono); font-size: 10px; letter-spacing: .08em;
+  font-family: var(--mono); font-size: 14px; letter-spacing: 0;
   color: var(--muted);
 }
 .md-venue {
@@ -1000,7 +999,7 @@ section.block { padding: 140px 32px; border-top: 1px solid var(--line); position
   text-wrap: pretty;
 }
 .md-authors {
-  font-family: var(--mono); font-size: 10px; letter-spacing: .04em;
+  font-family: var(--mono); font-size: 13.5px; letter-spacing: 0;
   color: var(--muted); margin-top: 4px;
 }
 .md-paper {
@@ -1014,19 +1013,19 @@ section.block { padding: 140px 32px; border-top: 1px solid var(--line); position
 }
 
 /* Appearances list */
-.appearances { padding: 0 32px; }
+.appearances { padding: 0 var(--gut); }
 .app-filters {
   display: flex; justify-content: space-between; align-items: baseline;
   border-bottom: 1px solid var(--line); padding-bottom: 18px; margin-bottom: 0;
 }
 .app-label {
-  font-family: var(--mono); font-size: 11px; letter-spacing: .18em;
-  text-transform: uppercase; color: var(--muted);
+  font-family: var(--mono); font-size: 15px; letter-spacing: 0;
+  color: var(--muted);
 }
 .app-tabs { display: flex; gap: 4px; }
 .app-tabs button {
-  font-family: var(--mono); font-size: 11px; letter-spacing: .12em;
-  text-transform: uppercase; color: var(--muted);
+  font-family: var(--mono); font-size: 15px; font-weight: 500; letter-spacing: 0;
+  color: var(--muted);
   padding: 8px 14px; background: transparent; border: 1px solid transparent;
   cursor: pointer; transition: all .2s;
   display: inline-flex; align-items: center; gap: 6px;
@@ -1040,9 +1039,9 @@ section.block { padding: 140px 32px; border-top: 1px solid var(--line); position
 .app-list { list-style: none; padding: 0; margin: 0; }
 .app-row {
   display: grid;
-  grid-template-columns: 90px 100px 1fr 200px 32px;
-  gap: 32px; align-items: baseline;
-  padding: 22px 0;
+  grid-template-columns: 80px 110px minmax(0, 1fr) 190px 24px;
+  gap: 28px; align-items: baseline;
+  padding: 18px 0;
   border-bottom: 1px solid var(--line-2);
   transition: background .2s;
   position: relative;
@@ -1050,12 +1049,12 @@ section.block { padding: 140px 32px; border-top: 1px solid var(--line); position
 .app-row.clickable { cursor: pointer; }
 .app-row:hover { background: color-mix(in oklch, var(--amber) 6%, transparent); }
 .app-date {
-  font-family: var(--mono); font-size: 11px; letter-spacing: .08em;
+  font-family: var(--mono); font-size: 14.5px; letter-spacing: 0; font-variant-numeric: tabular-nums;
   color: var(--muted);
 }
 .app-kind {
-  font-family: var(--mono); font-size: 9px; letter-spacing: .16em;
-  text-transform: uppercase; color: var(--ink);
+  font-family: var(--mono); font-size: 13px; letter-spacing: 0;
+  color: var(--ink);
   padding: 3px 8px; background: var(--paper-2); border: 1px solid var(--line);
   justify-self: start; white-space: nowrap;
 }
@@ -1071,7 +1070,7 @@ section.block { padding: 140px 32px; border-top: 1px solid var(--line); position
 }
 .app-row.open .app-venue .v-detail { max-height: 600px; margin-top: 10px; opacity: 1; }
 .app-venue .v-multi {
-  font-family: var(--mono); font-size: 11px; letter-spacing: .08em;
+  font-family: var(--mono); font-size: 14px; letter-spacing: 0;
   color: var(--amber); margin-left: 8px; vertical-align: middle;
   font-weight: 500;
 }
@@ -1086,17 +1085,17 @@ section.block { padding: 140px 32px; border-top: 1px solid var(--line); position
   text-wrap: pretty;
 }
 .app-venue .v-meta {
-  font-family: var(--mono); font-size: 10px; letter-spacing: .1em;
-  color: var(--muted); text-transform: uppercase; margin-top: 6px;
+  font-family: var(--mono); font-size: 14px; letter-spacing: 0;
+  color: var(--muted); margin-top: 4px;
 }
 .app-expand {
   font-family: var(--mono); font-size: 14px; color: var(--muted);
-  text-align: right; transition: transform .3s, color .3s;
-  align-self: center;
+  text-align: center; transition: transform .3s, color .3s;
+  align-self: baseline;
 }
 .app-row.open .app-expand { transform: rotate(45deg); color: var(--amber); }
 .app-city {
-  font-family: var(--mono); font-size: 12px; letter-spacing: .06em;
+  font-family: var(--mono); font-size: 14.5px; letter-spacing: 0;
   color: var(--ink); text-align: right;
 }
 
@@ -1155,7 +1154,7 @@ section.block { padding: 140px 32px; border-top: 1px solid var(--line); position
 .course {
   display: grid; grid-template-columns: 140px 1fr 220px;
   gap: 40px;
-  padding: 36px 0;
+  padding: 36px 28px 36px 0; /* right: room for the + sign */
   border-bottom: 1px solid var(--line);
   align-items: start;
   position: relative;
@@ -1416,8 +1415,10 @@ footer {
     max-height: 60vh;
     animation: none;
   }
-  .app-row { grid-template-columns: 80px 90px 1fr; gap: 16px; }
-  .app-city { grid-column: 3; text-align: left; font-size: 11px; }
+  .app-row { grid-template-columns: 80px 100px 1fr; gap: 10px 16px; }
+  .app-city { grid-column: 3; text-align: left; font-size: 14px; }
+  .app-row { padding-right: 28px; }
+  .app-expand { position: absolute; right: 0; top: 18px; }
 }
 
 /* ========== Phone (<=640px) ========== */
@@ -1512,16 +1513,16 @@ footer {
   .appearances { padding: 0 20px; }
   .app-filters { flex-direction: column; gap: 14px; align-items: stretch; padding-bottom: 14px; }
   .app-tabs { flex-wrap: wrap; gap: 6px; }
-  .app-tabs button { padding: 7px 10px; font-size: 10px; }
+  .app-tabs button { padding: 9px 14px; font-size: 15px; }
   .app-row {
-    grid-template-columns: 1fr; gap: 6px;
-    padding: 16px 0;
+    grid-template-columns: auto 1fr; gap: 6px 12px; align-items: center;
+    padding: 16px 28px 16px 0;
   }
-  .app-date { font-size: 10px; }
+  .app-date { font-size: 14px; }
   .app-kind { justify-self: start; }
-  .app-city { grid-column: auto; text-align: left; font-size: 10px; }
+  .app-venue, .app-city { grid-column: 1 / -1; text-align: left; }
+  .app-city { font-size: 14px; }
   .app-venue .v-main { font-size: 16px; }
-  .app-expand { text-align: left; justify-self: start; align-self: start; }
 
   /* Education */
   .edu-card { padding: 26px 22px; }

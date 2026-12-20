@@ -1,0 +1,49 @@
+<!doctype html>
+<!-- Built by build/build.mjs from src/ and build/template.html. Do not edit index.html by hand. -->
+<html lang="en" data-mode="paper" data-palette="espresso">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>{{title}}</title>
+<meta name="description" content="{{description}}"/>
+<meta name="author" content="Ziyi (Iggy) Zhao"/>
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large"/>
+<link rel="canonical" href="{{url}}"/>
+<link rel="icon" href="favicon.ico" sizes="48x48 32x32"/>
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png"/>
+<meta name="theme-color" content="#171310"/>
+<link rel="alternate" type="text/markdown" href="llms.txt" title="Plain text version of this page"/>
+
+<meta property="og:type" content="profile"/>
+<meta property="og:site_name" content="Ziyi (Iggy) Zhao"/>
+<meta property="og:title" content="{{title}}"/>
+<meta property="og:description" content="{{description}}"/>
+<meta property="og:url" content="{{url}}"/>
+<meta property="og:image" content="{{url}}assets/share-card.jpg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content="Ziyi (Iggy) Zhao, Assistant Professor of Information Systems and Business Analytics, Florida International University"/>
+<meta name="twitter:card" content="summary_large_image"/>
+
+<script>try{if(localStorage.getItem("view")==="light")document.documentElement.removeAttribute("data-palette")}catch(e){}</script>
+<link rel="preload" href="assets/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin/>
+<link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin/>
+<link rel="preload" href="assets/portrait-fiu-warm-hd.jpg" as="image" fetchpriority="high"/>
+<link rel="stylesheet" href="dist/site.css?v={{cssHash}}"/>
+<noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+<script defer src="dist/app.js?v={{jsHash}}"></script>
+<script type="application/ld+json">{{jsonld}}</script>
+
+<!-- Microsoft Clarity: pageviews, heatmaps, session recordings -->
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "wdxvq8ccnp");
+</script>
+</head>
+<body>
+<div id="root">{{app}}</div>
+</body>
+</html>
