@@ -262,6 +262,7 @@ function MapSection() {
                   </li>
                 ))}
               </ol>
+              {activeCity.items.some(t => (t.authors || "").includes("*")) && <div className="presenter-key">* Presenter</div>}
             </aside>
           );
         })()}
@@ -308,6 +309,7 @@ function MapSection() {
                             {t.authors && <div className="v-meta">{t.authors}</div>}
                           </div>
                         ))}
+                        {g.talks.some(t => (t.authors || "").includes("*")) && <div className="presenter-key">* Presenter</div>}
                       </div>
                     </div>
                     <div className="app-city">{g.city}</div>

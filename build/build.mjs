@@ -179,6 +179,8 @@ ${li(CV.invitedTalks.map((t) => `${t.venue}, ${t.city} (${t.date})`))}
 
 ## Conference and workshop talks
 
+An asterisk marks the presenter.
+
 ${li(CV.presentations.map((t) => `${t.displayDate}: "${t.title}". ${t.authors}. ${t.venue}, ${t.city}`))}
 `);
 
