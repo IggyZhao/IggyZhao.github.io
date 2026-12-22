@@ -119,7 +119,7 @@ MIS Quarterly; Information Systems Research; Journal of the Association for Info
 An asterisk marks the presenter.
 
 - 2027-02: "The Verification Tax and the Routinization Dividend: How Ambient AI Scribes Reshape Physician Work". Hertelendy, Cho, Zhao, Li*. 2nd Workshop on Responsible Tech (WORTH 2027), Tucson, AZ
-- 2026-12: "The Verification Tax and the Routinization Dividend: How Ambient AI Scribes Reshape Physician Work". Hertelendy, Cho, Zhao, Li*. Workshop on Information Systems and Economics (WISE 2026), Lisbon, Portugal
+- 2026-12: "The Verification Tax and the Routinization Dividend: How Ambient AI Scribes Reshape Physician Work". Hertelendy, Cho*, Zhao, Li. Workshop on Information Systems and Economics (WISE 2026), Lisbon, Portugal
 - undefined: "The Anatomy of a Skill: Triple-Interface Design and the Structural Determinants of Agentic-Artifact Adoption". Boussioux, Zhao, Cho*. International Conference on Information Systems (ICIS 2026), Lisbon, Portugal
 - 2026-12: "The Verification Tax and the Routinization Dividend: How Ambient AI Scribes Reshape Physician Work". Hertelendy*, Cho, Zhao, Li. Stanford AI+HEALTH Conference (AI+HEALTH 2026), Stanford, CA (virtual)
 - 2026-11: "The Verification Tax and the Routinization Dividend: How Ambient AI Scribes Reshape Physician Work". Hertelendy, Cho, Zhao*, Li. Decision Sciences Institute Annual Meeting (DSI 2026), San Francisco, CA
